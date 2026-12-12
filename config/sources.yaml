@@ -1,0 +1,271 @@
+# Curated Washington, D.C. Event Sources
+# Edit this file to add, disable, or recategorize organizations and event hubs.
+#
+# Categories:
+#   conservative  - Conservative, center-right, libertarian, classical liberal orgs
+#   moderate      - Moderate, centrist, bipartisan think tanks & civic forums
+#   corporate     - Business, trade associations, corporate & policy-media summits
+#   tech_policy   - DC tech, defense tech, AI & startup policy socials/dinners
+#
+# Adapter types:
+#   structured    - Parses JSON-LD (schema.org/Event), RSS/Atom, iCal, and HTML event cards
+#   luma          - Parses Luma city/calendar public hubs (lu.ma / luma.com)
+#   eventbrite    - Parses Eventbrite Washington, DC public listings via JSON-LD
+
+settings:
+  timezone: America/New_York
+  default_lookahead_days: 30
+  digest_lookahead_days: 14
+  include_virtual: false
+  max_detail_fetches_per_source: 8
+  request_timeout_seconds: 18
+
+sources:
+  # ---------------------------------------------------------------------------
+  # Conservative / Center-Right / Libertarian Organizations
+  # ---------------------------------------------------------------------------
+  - name: American Enterprise Institute (AEI)
+    adapter: structured
+    url: https://www.aei.org/events/
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+  - name: The Heritage Foundation
+    adapter: structured
+    url: https://www.heritage.org/events
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Cato Institute
+    adapter: structured
+    url: https://www.cato.org/events
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Hudson Institute
+    adapter: structured
+    url: https://www.hudson.org/events
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Federalist Society
+    adapter: structured
+    url: https://fedsoc.org/events
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+  - name: R Street Institute
+    adapter: structured
+    url: https://www.rstreet.org/events/
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Manhattan Institute
+    adapter: structured
+    url: https://manhattan.institute/events
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Competitive Enterprise Institute (CEI)
+    adapter: structured
+    url: https://cei.org/events/
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Foundation for Defense of Democracies (FDD)
+    adapter: structured
+    url: https://www.fdd.org/events/
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Independent Women's Forum (IWF)
+    adapter: structured
+    url: https://www.iwf.org/events/
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+  - name: America's Future
+    adapter: structured
+    url: https://americasfuture.org/events/
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+  - name: DC GOP
+    adapter: structured
+    url: https://www.dcgop.com/events
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Capitol Hill Club
+    adapter: structured
+    url: https://www.capitolhillclub.org/events
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+  # ---------------------------------------------------------------------------
+  # Moderate / Bipartisan / Centrist Think Tanks & Forums
+  # ---------------------------------------------------------------------------
+  - name: Bipartisan Policy Center (BPC)
+    adapter: structured
+    url: https://bipartisanpolicy.org/events/
+    category: moderate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Brookings Institution
+    adapter: structured
+    url: https://www.brookings.edu/events/
+    category: moderate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: CSIS
+    adapter: structured
+    url: https://www.csis.org/events
+    category: moderate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Atlantic Council
+    adapter: structured
+    url: https://www.atlanticcouncil.org/events/
+    category: moderate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Niskanen Center
+    adapter: structured
+    url: https://www.niskanencenter.org/events/
+    category: moderate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Third Way
+    adapter: structured
+    url: https://www.thirdway.org/events
+    category: moderate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Aspen Institute DC
+    adapter: structured
+    url: https://www.aspeninstitute.org/events/
+    category: moderate
+    default_city: Washington, DC
+    enabled: true
+
+  # ---------------------------------------------------------------------------
+  # Corporate / Business / Policy-Media Summits & Dinners
+  # ---------------------------------------------------------------------------
+  - name: U.S. Chamber of Commerce
+    adapter: structured
+    url: https://www.uschamber.com/events
+    category: corporate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Economic Club of Washington, D.C.
+    adapter: structured
+    url: https://www.economicclub.org/events
+    category: corporate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: POLITICO Live
+    adapter: structured
+    url: https://www.politico.com/live-events
+    category: corporate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Punchbowl News Events
+    adapter: structured
+    url: https://punchbowl.news/events/
+    category: corporate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Axios Live
+    adapter: structured
+    url: https://www.axios.com/live
+    category: corporate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Semafor Events
+    adapter: structured
+    url: https://www.semafor.com/events
+    category: corporate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: The Hill Events
+    adapter: structured
+    url: https://thehill.com/events/
+    category: corporate
+    default_city: Washington, DC
+    enabled: true
+
+  # ---------------------------------------------------------------------------
+  # Luma Public Hubs (Tech, Policy, Defense, Dinners & Receptions in DC)
+  # ---------------------------------------------------------------------------
+  - name: Luma Washington DC Hub
+    adapter: luma
+    url: https://lu.ma/dc
+    category: tech_policy
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Luma STATION DC
+    adapter: luma
+    url: https://lu.ma/stationdc
+    category: tech_policy
+    default_city: Washington, DC
+    enabled: true
+
+  # ---------------------------------------------------------------------------
+  # Eventbrite Washington DC Listings
+  # ---------------------------------------------------------------------------
+  - name: Eventbrite DC Government & Politics
+    adapter: eventbrite
+    url: https://www.eventbrite.com/d/dc--washington/government--events/
+    category: moderate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Eventbrite DC Business & Networking
+    adapter: eventbrite
+    url: https://www.eventbrite.com/d/dc--washington/business--events/
+    category: corporate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Eventbrite DC Conservative & Policy
+    adapter: eventbrite
+    url: https://www.eventbrite.com/d/dc--washington/conservative-policy/
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
+# Targeted AI web-search queries used by the daily Antigravity Scheduled Automation
+# to uncover unlisted Partiful, Luma, SplashThat, and newsletter-shared DC invites.
+ai_discovery_queries:
+  - '"partiful.com/e/" ("Washington" OR "DC" OR "Capitol Hill" OR "K Street") (dinner OR reception OR "happy hour" OR policy OR networking OR conservative OR moderate)'
+  - '"lu.ma/" ("Washington, DC" OR "Washington DC") (policy OR defense OR dinner OR reception OR happy hour OR tech OR conservative OR bipartisan)'
+  - '"splashthat.com" ("Washington, DC" OR "Washington DC") (reception OR dinner OR summit OR forum OR Politico OR Axios OR Punchbowl)'
+  - 'Washington DC upcoming events (Heritage Foundation OR AEI OR Cato Institute OR Hudson Institute OR Manhattan Institute) RSVP'
+  - 'Washington DC upcoming events (Bipartisan Policy Center OR Atlantic Council OR Economic Club OR U.S. Chamber OR Politico Live OR Punchbowl News OR Axios Live) RSVP'
+  - 'Washington DC upcoming conservative OR moderate OR bipartisan reception OR dinner OR gala OR convention RSVP'

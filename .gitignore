@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env
+_site/
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/ai_discovered_*.json
+digests/20*.md
+digests/20*.html

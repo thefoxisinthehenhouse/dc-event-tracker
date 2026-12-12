@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DC Events Tracker — Saturday, December 12, 2026</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --navy: #0f172a;
+      --accent: #2563eb;
+      --purple: #7c3aed;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.45;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #fff;
+      padding: 28px 20px 24px;
+      border-bottom: 3px solid #3b82f6;
+    }
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: #93c5fd;
+      font-weight: 700;
+    }
+    h1 {
+      margin: 6px 0 4px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: #cbd5e1;
+      font-size: 14px;
+      margin: 0 0 18px;
+    }
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .stat-pill {
+      background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 13px;
+      color: #f8fafc;
+    }
+    .stat-pill strong { font-size: 16px; margin-right: 4px; }
+    .stat-pill.highlight {
+      background: rgba(124, 58, 237, 0.32);
+      border-color: rgba(167, 139, 250, 0.45);
+    }
+
+    .controls-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(241, 245, 249, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+    }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .controls-row:last-child { margin-bottom: 0; }
+    .search-box {
+      flex: 1 1 260px;
+      padding: 9px 14px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      font-size: 14px;
+      background: #fff;
+      color: var(--ink);
+      outline: none;
+    }
+    .search-box:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37,99,235,0.12); }
+    select.sort-select {
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      font-size: 13px;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      color: #334155;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+    .pill:hover { border-color: #94a3b8; background: #f8fafc; }
+    .pill.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+    .pill.active-purple {
+      background: var(--purple);
+      color: #fff;
+      border-color: var(--purple);
+    }
+
+    main {
+      padding: 20px;
+    }
+    .results-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .card:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+    }
+    .card.social-invite {
+      border-left: 4px solid var(--invite-color, #4f46e5);
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 8px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .badge-new {
+      background: #dcfce7;
+      color: #166534;
+    }
+    .badge-cat {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+    }
+    .badge-type {
+      background: #f1f5f9;
+      color: #475569;
+      font-weight: 600;
+    }
+    .card-title {
+      margin: 0 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .card-title a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .card-title a:hover { color: var(--accent); text-decoration: underline; }
+    .meta {
+      font-size: 13px;
+      color: #334155;
+      margin-bottom: 4px;
+    }
+    .meta strong { color: var(--ink); }
+    .location {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .desc {
+      font-size: 12.5px;
+      color: #475569;
+      margin: 0 0 12px;
+    }
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid #f1f5f9;
+    }
+    .rsvp-btn {
+      display: inline-block;
+      padding: 7px 13px;
+      border-radius: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #fff;
+      text-decoration: none;
+      background: var(--invite-color, #1d4ed8);
+    }
+    .rsvp-btn:hover { opacity: 0.9; }
+    .src-link {
+      font-size: 12px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .src-link:hover { text-decoration: underline; }
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 40px 20px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--muted);
+    }
+    footer {
+      padding: 20px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="eyebrow">Washington, D.C. Daily Briefing</div>
+      <h1>DC Events Tracker</h1>
+      <p class="subtitle">Updated Sat, Dec 12, 2026 at 4:11 PM ET &bull; Moderate, Conservative, Corporate &amp; Tech/Policy Events</p>
+      <div class="stats">
+        <div class="stat-pill"><strong>18</strong> Upcoming Events</div>
+        <div class="stat-pill"><strong>18</strong> New Today</div>
+        <div class="stat-pill highlight"><strong>13</strong> Direct Invites (Partiful / Luma / Splash / Eventbrite)</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls-wrap">
+    <div class="container">
+      <div class="controls-row">
+        <input id="searchInput" class="search-box" type="search" placeholder="Search events, hosts, venues (e.g. AEI, dinner, Capitol Hill, Luma, Partiful)..." />
+        <select id="sortSelect" class="sort-select" aria-label="Sort events">
+          <option value="soonest">Sort: Soonest First</option>
+          <option value="score">Sort: Top Picks</option>
+          <option value="invites">Sort: Direct Invites First</option>
+        </select>
+      </div>
+      <div class="controls-row">
+        <div class="pill-group" id="viewFilters">
+          <button class="pill active" data-view="all">All Upcoming</button>
+          <button class="pill" data-view="new">New Today (18)</button>
+          <button class="pill" data-view="invites">Direct Invites (13)</button>
+          <button class="pill" data-view="dinners">Dinners, Receptions &amp; Happy Hours</button>
+          <button class="pill" data-view="summits">Conventions &amp; Summits</button>
+        </div>
+      </div>
+      <div class="controls-row">
+        <div class="pill-group" id="catFilters">
+          <button class="pill active" data-cat="all">All Affiliations</button>
+          <button class="pill" data-cat="conservative">Conservative / Center-Right</button>
+          <button class="pill" data-cat="moderate">Moderate / Bipartisan</button>
+          <button class="pill" data-cat="corporate">Corporate / Media</button>
+          <button class="pill" data-cat="tech_policy">DC Tech &amp; Defense</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="results-meta">
+        <span id="resultCount">Showing 18 events</span>
+        <span>Bookmark this page &mdash; it refreshes automatically every morning at 8:00 AM ET</span>
+      </div>
+      <div id="eventGrid" class="grid"></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      Source scan health: 17/32 direct web sources scanned cleanly.
+      &bull; Updated daily via GitHub Actions &bull; Edit sources in <code>config/sources.yaml</code>
+    </div>
+  </footer>
+
+  <script>
+    const EVENTS = [{"id": 20, "title": "DC Media Diversity Happy Hour & Mixer 2026", "start_time": "2026-12-14T00:00:00-05:00", "end_time": "2026-12-14T00:00:00-05:00", "date_display": "Mon, Dec 14", "organizer": "Eventbrite DC Business & Networking", "location": "Proper Bar, 300 K Street Northwest, Washington, DC, 20001", "event_url": "https://eventbrite.com/e/dc-media-diversity-happy-hour-mixer-2026-tickets-2005796043962", "rsvp_url": "https://eventbrite.com/e/dc-media-diversity-happy-hour-mixer-2026-tickets-2005796043962", "primary_link": "https://eventbrite.com/e/dc-media-diversity-happy-hour-mixer-2026-tickets-2005796043962", "invite_platform": "eventbrite", "invite_platform_label": "Eventbrite", "category": "corporate", "category_label": "Corporate / Media", "event_type": "dinner_reception", "event_type_label": "Dinner / Reception / Happy Hour", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Eventbrite DC Business & Networking", "description": "Unite in Diversity at this transformative networking event, where journalists and media professionals from diverse origins connect and grow", "relevance_score": 94, "canonical_url": "https://eventbrite.com/e/dc-media-diversity-happy-hour-mixer-2026-tickets-2005796043962", "fingerprint": "9f8ac2571fbc7802", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": true, "invite_priority": 70, "invite_fg": "#c2410c", "invite_bg": "#fff7ed", "category_color": "#0f766e", "sort_ts": 1797224400}, {"id": 14, "title": "Managing Data Center Water Use: Impacts and Best Practices", "start_time": "2026-12-14T00:00:00-05:00", "end_time": null, "date_display": "Mon, Dec 14", "organizer": "CSIS", "location": "Washington, DC", "event_url": "https://csis.org/events/managing-data-center-water-use-impacts-and-best-practices", "rsvp_url": "https://csis.org/events/managing-data-center-water-use-impacts-and-best-practices", "primary_link": "https://csis.org/events/managing-data-center-water-use-impacts-and-best-practices", "invite_platform": "org_direct", "invite_platform_label": "Org RSVP", "category": "moderate", "category_label": "Moderate / Bipartisan", "event_type": "panel_briefing", "event_type_label": "Panel / Policy Briefing", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "CSIS", "description": "Managing Data Center Water Use: Impacts and Best Practices Please join the CSIS Global Food and Water Security Program and the CSIS Wadhwani AI Center for a public discussion about better approaches to managing the water impacts of data centers in the United States. Event — December 14, 2026", "relevance_score": 80, "canonical_url": "https://csis.org/events/managing-data-center-water-use-impacts-and-best-practices", "fingerprint": "e5d21a60f381866f", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": false, "invite_priority": 40, "invite_fg": "#334155", "invite_bg": "#f1f5f9", "category_color": "#1d4ed8", "sort_ts": 1797224400}, {"id": 51, "title": "DMV Startup & AI Community - EOY Gathering (yes, indoors)", "start_time": "2026-12-14T18:00:00-05:00", "end_time": "2026-12-14T21:30:00-05:00", "date_display": "Mon, Dec 14 · 6:00 PM ET", "organizer": "Amir Feizpour", "location": "Arlington, VA", "event_url": "https://lu.ma/8u7dagaj", "rsvp_url": "https://lu.ma/8u7dagaj", "primary_link": "https://lu.ma/8u7dagaj", "invite_platform": "luma", "invite_platform_label": "Luma", "category": "tech_policy", "category_label": "DC Tech & Defense Policy", "event_type": "other", "event_type_label": "Event", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Luma Washington DC Hub", "description": "", "relevance_score": 86, "canonical_url": "https://lu.ma/8u7dagaj", "fingerprint": "988051437951355c", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": true, "invite_priority": 90, "invite_fg": "#4f46e5", "invite_bg": "#eef2ff", "category_color": "#6d28d9", "sort_ts": 1797289200}, {"id": 15, "title": "Ocean Security and Human Rights Forum", "start_time": "2026-12-15T00:00:00-05:00", "end_time": null, "date_display": "Tue, Dec 15", "organizer": "CSIS", "location": "Washington, DC", "event_url": "https://csis.org/events/ocean-security-human-rights-forum-2026", "rsvp_url": "https://csis.org/events/ocean-security-human-rights-forum-2026", "primary_link": "https://csis.org/events/ocean-security-human-rights-forum-2026", "invite_platform": "org_direct", "invite_platform_label": "Org RSVP", "category": "moderate", "category_label": "Moderate / Bipartisan", "event_type": "convention_summit", "event_type_label": "Convention / Summit", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "CSIS", "description": "Ocean Security and Human Rights Forum This event will explore the impacts that Illegal, Unreported, and Unregulated Fishing (IUUF) has on coastal state economies and security in west Africa and the Indian Ocean. Event — December 15, 2026", "relevance_score": 86, "canonical_url": "https://csis.org/events/ocean-security-human-rights-forum-2026", "fingerprint": "b8044d0bfeeaaa8c", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": false, "invite_priority": 40, "invite_fg": "#334155", "invite_bg": "#f1f5f9", "category_color": "#1d4ed8", "sort_ts": 1797310800}, {"id": 52, "title": "Defense Tech DC 022", "start_time": "2026-12-15T18:00:00-05:00", "end_time": "2026-12-15T20:30:00-05:00", "date_display": "Tue, Dec 15 · 6:00 PM ET", "organizer": "Margaret Roth", "location": "Washington, DC", "event_url": "https://lu.ma/dtdc022", "rsvp_url": "https://lu.ma/dtdc022", "primary_link": "https://lu.ma/dtdc022", "invite_platform": "luma", "invite_platform_label": "Luma", "category": "tech_policy", "category_label": "DC Tech & Defense Policy", "event_type": "other", "event_type_label": "Event", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Luma Washington DC Hub", "description": "[Approval/Waitlist]", "relevance_score": 86, "canonical_url": "https://lu.ma/dtdc022", "fingerprint": "99b4958ff3656578", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": true, "invite_priority": 90, "invite_fg": "#4f46e5", "invite_bg": "#eef2ff", "category_color": "#6d28d9", "sort_ts": 1797375600}, {"id": 53, "title": "Holiday Ales & Liberty Tales 2026", "start_time": "2026-12-16T00:00:00-05:00", "end_time": null, "date_display": "Wed, Dec 16", "organizer": "R Street Institute", "location": "Washington, DC", "event_url": "https://rstreet.org/events/holiday-ales-liberty-tales-2026", "rsvp_url": "https://rstreet.org/events/holiday-ales-liberty-tales-2026", "primary_link": "https://rstreet.org/events/holiday-ales-liberty-tales-2026", "invite_platform": "org_direct", "invite_platform_label": "Org RSVP", "category": "conservative", "category_label": "Conservative / Center-Right", "event_type": "dinner_reception", "event_type_label": "Dinner / Reception / Happy Hour", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "R Street Institute", "description": "Dec 16 Holiday Ales & Liberty Tales 2026 Events hosted by RSI AND In-Person 4:30PM – 6:30PM EST", "relevance_score": 89, "canonical_url": "https://rstreet.org/events/holiday-ales-liberty-tales-2026", "fingerprint": "b502f07bb5c789fe", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": false, "invite_priority": 40, "invite_fg": "#334155", "invite_bg": "#f1f5f9", "category_color": "#b91c1c", "sort_ts": 1797397200}, {"id": 48, "title": "DC Founders & Funders Open House", "start_time": "2026-12-16T10:00:00-05:00", "end_time": "2026-12-16T12:00:00-05:00", "date_display": "Wed, Dec 16 · 10:00 AM ET", "organizer": "STATION DC", "location": "STATION DC, Washington, DC", "event_url": "https://lu.ma/b0eard2y", "rsvp_url": "https://lu.ma/b0eard2y", "primary_link": "https://lu.ma/b0eard2y", "invite_platform": "luma", "invite_platform_label": "Luma", "category": "tech_policy", "category_label": "DC Tech & Defense Policy", "event_type": "networking_mixer", "event_type_label": "Networking / Mixer", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Luma STATION DC", "description": "[Approval/Waitlist]", "relevance_score": 100, "canonical_url": "https://lu.ma/b0eard2y", "fingerprint": "f2e1c9bbfbb3b4be", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": true, "invite_priority": 90, "invite_fg": "#4f46e5", "invite_bg": "#eef2ff", "category_color": "#6d28d9", "sort_ts": 1797433200}, {"id": 56, "title": "The Future of Free Enterprise and Limited Government: A Conversation with Senator Rand Paul (Reception to Follow)", "start_time": "2026-12-16T17:00:00-05:00", "end_time": "2026-12-16T19:00:00-05:00", "date_display": "Wed, Dec 16 · 5:00 PM ET", "organizer": "Cato Institute", "location": "Cato Institute, 1000 Massachusetts Ave NW, Washington, DC (In-Person and Livestream)", "event_url": "https://cato.org/events", "rsvp_url": "https://cato.org/events", "primary_link": "https://cato.org/events", "invite_platform": "org_direct", "invite_platform_label": "Org RSVP", "category": "conservative", "category_label": "Conservative / Center-Right", "event_type": "dinner_reception", "event_type_label": "Dinner / Reception / Happy Hour", "attendance_mode": "hybrid", "attendance_label": "Hybrid (DC + Online)", "source_name": "AI Web Discovery", "description": "Senator Rand Paul sits down with Cato President Peter Goettler for a fireside chat on federal spending, debt, and economic freedom, with an in-person reception to follow.", "relevance_score": 85, "canonical_url": "https://cato.org/events", "fingerprint": "b513383465ac74a1", "first_seen_at": "2026-12-06T01:06:55.731778-05:00", "last_seen_at": "2026-12-06T01:06:55.731778-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": false, "invite_priority": 40, "invite_fg": "#334155", "invite_bg": "#f1f5f9", "category_color": "#b91c1c", "sort_ts": 1797458400}, {"id": 25, "title": "Washington DC Healthcare, Pharma & Business Networking Event", "start_time": "2026-12-18T00:00:00-05:00", "end_time": "2026-12-18T00:00:00-05:00", "date_display": "Fri, Dec 18", "organizer": "Eventbrite DC Conservative & Policy", "location": "Roofers Union, 2446 18th Street Northwest, Washington, DC, 20009", "event_url": "https://eventbrite.ca/e/washington-dc-healthcare-pharma-business-networking-event-tickets-2004713761827", "rsvp_url": "https://eventbrite.ca/e/washington-dc-healthcare-pharma-business-networking-event-tickets-2004713761827", "primary_link": "https://eventbrite.ca/e/washington-dc-healthcare-pharma-business-networking-event-tickets-2004713761827", "invite_platform": "eventbrite", "invite_platform_label": "Eventbrite", "category": "conservative", "category_label": "Conservative / Center-Right", "event_type": "networking_mixer", "event_type_label": "Networking / Mixer", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Eventbrite DC Conservative & Policy", "description": "SUM OF FIVE | Meet Professionals In Healthcare, Pharma & Business", "relevance_score": 89, "canonical_url": "https://eventbrite.ca/e/washington-dc-healthcare-pharma-business-networking-event-tickets-2004713761827", "fingerprint": "b0ee12c53b702e12", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": true, "invite_priority": 70, "invite_fg": "#c2410c", "invite_bg": "#fff7ed", "category_color": "#b91c1c", "sort_ts": 1797570000}, {"id": 32, "title": "BOLLYWOOD CHRISTMAS NIGHT: DC AFTER DARK @ Zebbie's Garden | Dec 25", "start_time": "2026-12-25T00:00:00-05:00", "end_time": "2026-12-26T00:00:00-05:00", "date_display": "Fri, Dec 25", "organizer": "Eventbrite DC Conservative & Policy", "location": "Zebbie's Garden, 1223 Connecticut Avenue Northwest, Washington, DC, 20036", "event_url": "https://eventbrite.com/e/bollywood-christmas-night-dc-after-dark-zebbies-garden-dec-25-tickets-2005736510897", "rsvp_url": "https://eventbrite.com/e/bollywood-christmas-night-dc-after-dark-zebbies-garden-dec-25-tickets-2005736510897", "primary_link": "https://eventbrite.com/e/bollywood-christmas-night-dc-after-dark-zebbies-garden-dec-25-tickets-2005736510897", "invite_platform": "eventbrite", "invite_platform_label": "Eventbrite", "category": "conservative", "category_label": "Conservative / Center-Right", "event_type": "other", "event_type_label": "Event", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Eventbrite DC Conservative & Policy", "description": "Christmas gets a Bollywood takeover! Dance all night with Spindoctor at Zebbie’s Garden for a high-energy desi night in DC.", "relevance_score": 74, "canonical_url": "https://eventbrite.com/e/bollywood-christmas-night-dc-after-dark-zebbies-garden-dec-25-tickets-2005736510897", "fingerprint": "b8958e33c051e93e", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": true, "invite_priority": 70, "invite_fg": "#c2410c", "invite_bg": "#fff7ed", "category_color": "#b91c1c", "sort_ts": 1798174800}, {"id": 23, "title": "THE RESOLUTION NYE GALA AT HYATT REGENCY HOTEL", "start_time": "2026-12-31T00:00:00-05:00", "end_time": "2027-01-01T00:00:00-05:00", "date_display": "Thu, Dec 31", "organizer": "Eventbrite DC Conservative & Policy", "location": "HYATT REGENCY HOTEL, 2799 Richmond Hwy, Arlington, VA, 22202", "event_url": "https://eventbrite.com/e/the-resolution-nye-gala-at-hyatt-regency-hotel-tickets-1982798745423", "rsvp_url": "https://eventbrite.com/e/the-resolution-nye-gala-at-hyatt-regency-hotel-tickets-1982798745423", "primary_link": "https://eventbrite.com/e/the-resolution-nye-gala-at-hyatt-regency-hotel-tickets-1982798745423", "invite_platform": "eventbrite", "invite_platform_label": "Eventbrite", "category": "conservative", "category_label": "Conservative / Center-Right", "event_type": "dinner_reception", "event_type_label": "Dinner / Reception / Happy Hour", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Eventbrite DC Conservative & Policy", "description": "THE RESOLUTION NYE GALA AT HYATT REGENCY HOTEL", "relevance_score": 90, "canonical_url": "https://eventbrite.com/e/the-resolution-nye-gala-at-hyatt-regency-hotel-tickets-1982798745423", "fingerprint": "5db11a0d3e3d7a04", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": true, "invite_priority": 70, "invite_fg": "#c2410c", "invite_bg": "#fff7ed", "category_color": "#b91c1c", "sort_ts": 1798693200}, {"id": 24, "title": "Black Tie New Year's Eve Gala at the Luxurious Willard", "start_time": "2026-12-31T00:00:00-05:00", "end_time": "2027-01-01T00:00:00-05:00", "date_display": "Thu, Dec 31", "organizer": "Eventbrite DC Conservative & Policy", "location": "The Willard InterContinental Washington D.C., 1401 Pennsylvania Avenue Northwest, Washington, DC, 20004", "event_url": "https://eventbrite.com/e/black-tie-new-years-eve-gala-at-the-luxurious-willard-tickets-1980665134736", "rsvp_url": "https://eventbrite.com/e/black-tie-new-years-eve-gala-at-the-luxurious-willard-tickets-1980665134736", "primary_link": "https://eventbrite.com/e/black-tie-new-years-eve-gala-at-the-luxurious-willard-tickets-1980665134736", "invite_platform": "eventbrite", "invite_platform_label": "Eventbrite", "category": "conservative", "category_label": "Conservative / Center-Right", "event_type": "dinner_reception", "event_type_label": "Dinner / Reception / Happy Hour", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Eventbrite DC Conservative & Policy", "description": "Washington's premier New Year's Eve gala: Free flowing champagne, dinner, desserts, live bands, DJs, Dancing at the luxurious Willard.", "relevance_score": 90, "canonical_url": "https://eventbrite.com/e/black-tie-new-years-eve-gala-at-the-luxurious-willard-tickets-1980665134736", "fingerprint": "89707fc7f1910486", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": true, "invite_priority": 70, "invite_fg": "#c2410c", "invite_bg": "#fff7ed", "category_color": "#b91c1c", "sort_ts": 1798693200}, {"id": 26, "title": "2ND ANNUAL DC AFTER DARK NEW YEARS EVE GALA", "start_time": "2026-12-31T00:00:00-05:00", "end_time": "2027-01-01T00:00:00-05:00", "date_display": "Thu, Dec 31", "organizer": "Eventbrite DC Conservative & Policy", "location": "The Westin Washington, DC Downtown, 999 9th Street Northwest, Washington, DC, 20001", "event_url": "https://eventbrite.com/e/2nd-annual-dc-after-dark-new-years-eve-gala-tickets-1982798819645", "rsvp_url": "https://eventbrite.com/e/2nd-annual-dc-after-dark-new-years-eve-gala-tickets-1982798819645", "primary_link": "https://eventbrite.com/e/2nd-annual-dc-after-dark-new-years-eve-gala-tickets-1982798819645", "invite_platform": "eventbrite", "invite_platform_label": "Eventbrite", "category": "conservative", "category_label": "Conservative / Center-Right", "event_type": "dinner_reception", "event_type_label": "Dinner / Reception / Happy Hour", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Eventbrite DC Conservative & Policy", "description": "2ND ANNUAL DC AFTER DARK NEW YEARS EVE GALA", "relevance_score": 90, "canonical_url": "https://eventbrite.com/e/2nd-annual-dc-after-dark-new-years-eve-gala-tickets-1982798819645", "fingerprint": "680c20a1a2dd7c84", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": true, "invite_priority": 70, "invite_fg": "#c2410c", "invite_bg": "#fff7ed", "category_color": "#b91c1c", "sort_ts": 1798693200}, {"id": 29, "title": "Gatsby's VIP DC Fireworks New Year's Eve Yacht Party 2027", "start_time": "2026-12-31T00:00:00-05:00", "end_time": "2027-01-01T00:00:00-05:00", "date_display": "Thu, Dec 31", "organizer": "Eventbrite DC Conservative & Policy", "location": "Spirit of Washington DC by Hornblower, 580 Water St SW, Washington, DC, 20024", "event_url": "https://eventbrite.com/e/gatsbys-vip-dc-fireworks-new-years-eve-yacht-party-2027-tickets-1985045292907", "rsvp_url": "https://eventbrite.com/e/gatsbys-vip-dc-fireworks-new-years-eve-yacht-party-2027-tickets-1985045292907", "primary_link": "https://eventbrite.com/e/gatsbys-vip-dc-fireworks-new-years-eve-yacht-party-2027-tickets-1985045292907", "invite_platform": "eventbrite", "invite_platform_label": "Eventbrite", "category": "conservative", "category_label": "Conservative / Center-Right", "event_type": "dinner_reception", "event_type_label": "Dinner / Reception / Happy Hour", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Eventbrite DC Conservative & Policy", "description": "Join us for Gatsby-themed NYE Party—DJ dancing, buffet-style dinner, 4hr Premium Open Bar and more—aboard The Spirit Yacht of Washington DC.", "relevance_score": 90, "canonical_url": "https://eventbrite.com/e/gatsbys-vip-dc-fireworks-new-years-eve-yacht-party-2027-tickets-1985045292907", "fingerprint": "5355c59f5ce89fc4", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": true, "invite_priority": 70, "invite_fg": "#c2410c", "invite_bg": "#fff7ed", "category_color": "#b91c1c", "sort_ts": 1798693200}, {"id": 40, "title": "28th Annual Faculty Conference", "start_time": "2027-01-06T11:00:00-05:00", "end_time": null, "date_display": "Wed, Jan 06 · 11:00 AM ET", "organizer": "Federalist Society", "location": "Washington, DC", "event_url": "https://fedsoc.org/conferences/28th-annual-faculty-conference", "rsvp_url": "https://fedsoc.org/events/28th-annual-faculty-conference/registercheckguest", "primary_link": "https://fedsoc.org/events/28th-annual-faculty-conference/registercheckguest", "invite_platform": "org_direct", "invite_platform_label": "Org RSVP", "category": "conservative", "category_label": "Conservative / Center-Right", "event_type": "convention_summit", "event_type_label": "Convention / Summit", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Federalist Society", "description": "Register Jan 6 2027 Wednesday 11:00 a.m. EST 28th Annual Faculty Conference Sheraton New York 811 7th Avenue New York, NY 10019 In-Person Event Live Stream", "relevance_score": 78, "canonical_url": "https://fedsoc.org/conferences/28th-annual-faculty-conference", "fingerprint": "113e0315d57d123a", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": false, "invite_priority": 40, "invite_fg": "#334155", "invite_bg": "#f1f5f9", "category_color": "#b91c1c", "sort_ts": 1799251200}, {"id": 49, "title": "The Healthcare Revolution Roundtable (STATION DC MEMBERS ONLY)", "start_time": "2027-01-13T09:00:00-05:00", "end_time": "2027-01-13T10:30:00-05:00", "date_display": "Wed, Jan 13 · 9:00 AM ET", "organizer": "STATION DC", "location": "STATION DC, Washington, DC", "event_url": "https://lu.ma/stationdc-fr23", "rsvp_url": "https://lu.ma/stationdc-fr23", "primary_link": "https://lu.ma/stationdc-fr23", "invite_platform": "luma", "invite_platform_label": "Luma", "category": "tech_policy", "category_label": "DC Tech & Defense Policy", "event_type": "networking_mixer", "event_type_label": "Networking / Mixer", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Luma STATION DC", "description": "[Approval/Waitlist]", "relevance_score": 94, "canonical_url": "https://lu.ma/stationdc-fr23", "fingerprint": "63f21abb56cd1bfc", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": true, "invite_priority": 90, "invite_fg": "#4f46e5", "invite_bg": "#eef2ff", "category_color": "#6d28d9", "sort_ts": 1799848800}, {"id": 19, "title": "Law & Government Networking: Welcome to DC 120th Congress", "start_time": "2027-01-14T00:00:00-05:00", "end_time": "2027-01-14T00:00:00-05:00", "date_display": "Thu, Jan 14", "organizer": "Eventbrite DC Business & Networking", "location": "Focus Social Club, 1348 H Street Northeast, Washington, DC, 20002", "event_url": "https://eventbrite.com/e/law-government-networking-welcome-to-dc-120th-congress-tickets-2004682722989", "rsvp_url": "https://eventbrite.com/e/law-government-networking-welcome-to-dc-120th-congress-tickets-2004682722989", "primary_link": "https://eventbrite.com/e/law-government-networking-welcome-to-dc-120th-congress-tickets-2004682722989", "invite_platform": "eventbrite", "invite_platform_label": "Eventbrite", "category": "corporate", "category_label": "Corporate / Media", "event_type": "convention_summit", "event_type_label": "Convention / Summit", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Eventbrite DC Business & Networking", "description": "Join Them2Us for DC law and government networking, a panel and curated introductions as the 120th Congress begins. Jan. 14, 6–10 PM ET.", "relevance_score": 83, "canonical_url": "https://eventbrite.com/e/law-government-networking-welcome-to-dc-120th-congress-tickets-2004682722989", "fingerprint": "3377a1f94a0d92eb", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": true, "invite_priority": 70, "invite_fg": "#c2410c", "invite_bg": "#fff7ed", "category_color": "#0f766e", "sort_ts": 1799902800}, {"id": 34, "title": "2027 Society for the Rule of Law Summit", "start_time": "2027-01-25T00:00:00-05:00", "end_time": "2027-01-25T00:00:00-05:00", "date_display": "Mon, Jan 25", "organizer": "Eventbrite DC Government & Politics", "location": "The Ritz Carlton, 1150 22nd St NW, Washington, DC, 20037", "event_url": "https://eventbrite.com/e/2027-society-for-the-rule-of-law-summit-tickets-2004031747905", "rsvp_url": "https://eventbrite.com/e/2027-society-for-the-rule-of-law-summit-tickets-2004031747905", "primary_link": "https://eventbrite.com/e/2027-society-for-the-rule-of-law-summit-tickets-2004031747905", "invite_platform": "eventbrite", "invite_platform_label": "Eventbrite", "category": "moderate", "category_label": "Moderate / Bipartisan", "event_type": "convention_summit", "event_type_label": "Convention / Summit", "attendance_mode": "in_person", "attendance_label": "In-Person DC", "source_name": "Eventbrite DC Government & Politics", "description": "Join the Society for the Rule of Law for a day of engaging discussions on the future of constitutional government and American democracy.", "relevance_score": 83, "canonical_url": "https://eventbrite.com/e/2027-society-for-the-rule-of-law-summit-tickets-2004031747905", "fingerprint": "6462d62167a4867c", "first_seen_at": "2026-12-06T01:06:29.005336-05:00", "last_seen_at": "2026-12-06T01:06:29.005336-05:00", "emailed_at": null, "extra_sources": [], "is_new": true, "is_social_invite": true, "invite_priority": 70, "invite_fg": "#c2410c", "invite_bg": "#fff7ed", "category_color": "#1d4ed8", "sort_ts": 1800853200}];
+
+    let activeView = "all";
+    let activeCat = "all";
+    let searchTerm = "";
+    let sortMode = "soonest";
+
+    const grid = document.getElementById("eventGrid");
+    const countEl = document.getElementById("resultCount");
+    const searchInput = document.getElementById("searchInput");
+    const sortSelect = document.getElementById("sortSelect");
+
+    function esc(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function render() {
+      const q = searchTerm.trim().toLowerCase();
+      let filtered = EVENTS.filter(ev => {
+        if (activeView === "new" && !ev.is_new) return false;
+        if (activeView === "invites" && !ev.is_social_invite) return false;
+        if (activeView === "dinners" && ev.event_type !== "dinner_reception" && ev.event_type !== "networking_mixer") return false;
+        if (activeView === "summits" && ev.event_type !== "convention_summit") return false;
+        if (activeCat !== "all" && ev.category !== activeCat) return false;
+        if (q) {
+          const hay = `${ev.title} ${ev.organizer} ${ev.location} ${ev.description} ${ev.invite_platform_label} ${ev.category_label}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        if (sortMode === "score") {
+          return (b.relevance_score - a.relevance_score) || (a.sort_ts - b.sort_ts);
+        }
+        if (sortMode === "invites") {
+          return (b.invite_priority - a.invite_priority) || (b.relevance_score - a.relevance_score) || (a.sort_ts - b.sort_ts);
+        }
+        return (a.sort_ts - b.sort_ts) || (b.relevance_score - a.relevance_score);
+      });
+
+      countEl.textContent = `Showing ${filtered.length} of ${EVENTS.length} upcoming D.C. events`;
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty-state">No events match your current filters. Try switching tabs or clearing the search box.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(ev => {
+        const desc = ev.description ? `<p class="desc">${esc(ev.description.slice(0, 190))}${ev.description.length > 190 ? "..." : ""}</p>` : "";
+        const sourceLink = (ev.rsvp_url && ev.event_url && ev.rsvp_url !== ev.event_url)
+          ? `<a class="src-link" href="${esc(ev.event_url)}" target="_blank" rel="noopener">Source page</a>`
+          : `<span class="src-link">${esc(ev.attendance_label)}</span>`;
+        return `
+          <article class="card ${ev.is_social_invite ? "social-invite" : ""}" style="--invite-color:${esc(ev.invite_fg)};">
+            <div>
+              <div class="badges">
+                ${ev.is_new ? '<span class="badge badge-new">NEW</span>' : ''}
+                <span class="badge" style="background:${esc(ev.invite_bg)};color:${esc(ev.invite_fg)};">${esc(ev.invite_platform_label)}</span>
+                <span class="badge badge-cat" style="color:${esc(ev.category_color)};">${esc(ev.category_label)}</span>
+                <span class="badge badge-type">${esc(ev.event_type_label)}</span>
+              </div>
+              <h2 class="card-title"><a href="${esc(ev.primary_link)}" target="_blank" rel="noopener">${esc(ev.title)}</a></h2>
+              <div class="meta"><strong>${esc(ev.date_display)}</strong> &bull; ${esc(ev.organizer)}</div>
+              <div class="location">${esc(ev.location || "Washington, DC")}</div>
+              ${desc}
+            </div>
+            <div class="card-footer">
+              <a class="rsvp-btn" href="${esc(ev.primary_link)}" target="_blank" rel="noopener">Open ${esc(ev.invite_platform_label)} &rarr;</a>
+              ${sourceLink}
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    document.querySelectorAll("#viewFilters .pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#viewFilters .pill").forEach(b => b.classList.remove("active", "active-purple"));
+        activeView = btn.dataset.view;
+        btn.classList.add(activeView === "invites" ? "active-purple" : "active");
+        render();
+      });
+    });
+
+    document.querySelectorAll("#catFilters .pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#catFilters .pill").forEach(b => b.classList.remove("active"));
+        activeCat = btn.dataset.cat;
+        btn.classList.add("active");
+        render();
+      });
+    });
+
+    searchInput.addEventListener("input", e => {
+      searchTerm = e.target.value;
+      render();
+    });
+
+    sortSelect.addEventListener("change", e => {
+      sortMode = e.target.value;
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+name: Daily DC Events Scan & Publish
+
+on:
+  schedule:
+    # Runs daily at 13:00 UTC (8:00 AM EST / 9:00 AM EDT)
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "dc-events-pages"
+  cancel-in-progress: false
+
+jobs:
+  scan-and-publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dc-events
+        run: pip install -e ".[dev]"
+
+      - name: Run unit tests
+        run: pytest -q
+
+      - name: Scan Washington, D.C. event sources
+        run: python -m dc_events scan
+
+      - name: Build interactive index.html dashboard, Markdown & CSV
+        run: python -m dc_events digest --mark-seen
+
+      - name: Persist updated database, dashboard, and exports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html data/events.db data/events.csv digests/latest.md
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: daily DC events update ($(date -u +'%Y-%m-%d'))"
+            git push
+          else
+            echo "No changes to commit."
+          fi
+
+      - name: Prepare GitHub Pages site artifact
+        run: |
+          mkdir -p _site
+          cp index.html _site/index.html
+          cp data/events.csv _site/events.csv
+          cp digests/latest.md _site/latest.md
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
