@@ -45,7 +45,8 @@ class LumaScraper(BaseScraper):
 
     def parse_html(self, html: str, *, base_url: str, now: datetime | None = None) -> list[Event]:
         soup = BeautifulSoup(html, "lxml")
-        is_generic_hub = base_url.rstrip("/").endswith("/dc")
+        slug_tail = base_url.rstrip("/").rsplit("/", 1)[-1].lower()
+        is_generic_hub = slug_tail in {"dc", "dctech", "washington-dc"}
         events: list[Event] = []
         seen_urls: set[str] = set()
 

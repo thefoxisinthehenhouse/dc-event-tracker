@@ -191,3 +191,31 @@ def test_eventbrite_scraper_parses_itemlist_json_ld():
     assert len(events) == 1
     assert events[0].invite_platform == InvitePlatform.EVENTBRITE
     assert events[0].event_type == EventType.DINNER_RECEPTION
+
+
+def test_structured_scraper_parses_anchor_wrapped_event_cards():
+    now = datetime(2026, 12, 12, 8, 0, tzinfo=ET_TZ)
+    html = """
+    <html><body>
+      <div class="list">
+        <a href="/events/dc-energy-reception-2026">
+          UPCOMING Washington DC Clean Energy Policy Reception December 18, 2026
+        </a>
+        <a href="https://events.semafor.com/abudhabi-forum">
+          UPCOMING Global Summit: Abu Dhabi December 19, 2026
+        </a>
+      </div>
+    </body></html>
+    """
+    src = SourceConfig(
+        name="Third Way",
+        adapter="structured",
+        url="https://www.thirdway.org/events",
+        category=Category.MODERATE,
+    )
+    scraper = StructuredOrgScraper(src, _dummy_app_config())
+    events = scraper.parse_listing(html, base_url=src.url, now=now)
+    assert len(events) == 1
+    assert "Clean Energy Policy Reception" in events[0].title
+    assert events[0].event_type == EventType.DINNER_RECEPTION
+

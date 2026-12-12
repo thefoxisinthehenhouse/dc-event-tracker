@@ -59,6 +59,13 @@ sources:
     default_city: Washington, DC
     enabled: true
 
+  - name: Mercatus Center
+    adapter: structured
+    url: https://www.mercatus.org/events
+    category: conservative
+    default_city: Washington, DC
+    enabled: true
+
   - name: R Street Institute
     adapter: structured
     url: https://www.rstreet.org/events/
@@ -96,7 +103,7 @@ sources:
 
   - name: America's Future
     adapter: structured
-    url: https://americasfuture.org/events/
+    url: https://americasfuture.org/events/our-events/
     category: conservative
     default_city: Washington, DC
     enabled: true
@@ -108,12 +115,13 @@ sources:
     default_city: Washington, DC
     enabled: true
 
+  # Capitol Hill Club calendar requires member login; covered via AI discovery for public receptions
   - name: Capitol Hill Club
     adapter: structured
-    url: https://www.capitolhillclub.org/events
+    url: https://www.capitolhillclub.org/
     category: conservative
     default_city: Washington, DC
-    enabled: true
+    enabled: false
 
   # ---------------------------------------------------------------------------
   # Moderate / Bipartisan / Centrist Think Tanks & Forums
@@ -146,6 +154,27 @@ sources:
     default_city: Washington, DC
     enabled: true
 
+  - name: Wilson Center
+    adapter: structured
+    url: https://www.wilsoncenter.org/events
+    category: moderate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Carnegie Endowment
+    adapter: structured
+    url: https://carnegieendowment.org/events
+    category: moderate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: New America
+    adapter: structured
+    url: https://www.newamerica.org/events/
+    category: moderate
+    default_city: Washington, DC
+    enabled: true
+
   - name: Niskanen Center
     adapter: structured
     url: https://www.niskanencenter.org/events/
@@ -173,6 +202,13 @@ sources:
   - name: U.S. Chamber of Commerce
     adapter: structured
     url: https://www.uschamber.com/events
+    category: corporate
+    default_city: Washington, DC
+    enabled: true
+
+  - name: National Press Club
+    adapter: structured
+    url: https://www.press.org/events
     category: corporate
     default_city: Washington, DC
     enabled: true
@@ -220,7 +256,7 @@ sources:
     enabled: true
 
   # ---------------------------------------------------------------------------
-  # Luma Public Hubs (Tech, Policy, Defense, Dinners & Receptions in DC)
+  # Luma Public Hubs (Tech, Policy, Defense, AI, Dinners & Receptions in DC)
   # ---------------------------------------------------------------------------
   - name: Luma Washington DC Hub
     adapter: luma
@@ -232,6 +268,20 @@ sources:
   - name: Luma STATION DC
     adapter: luma
     url: https://lu.ma/stationdc
+    category: tech_policy
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Luma AI Collective DC
+    adapter: luma
+    url: https://lu.ma/ai-collective-dc
+    category: tech_policy
+    default_city: Washington, DC
+    enabled: true
+
+  - name: Luma Washington DC Tech
+    adapter: luma
+    url: https://lu.ma/dctech
     category: tech_policy
     default_city: Washington, DC
     enabled: true
@@ -260,12 +310,13 @@ sources:
     default_city: Washington, DC
     enabled: true
 
-# Targeted AI web-search queries used by the daily Antigravity Scheduled Automation
-# to uncover unlisted Partiful, Luma, SplashThat, and newsletter-shared DC invites.
+# Targeted AI web-search queries used by `dc_events ai-discover` (Gemini Google Search grounding)
+# and the local Antigravity automation to uncover unlisted Partiful, Luma, SplashThat, and
+# Cloudflare-protected DC organization invites.
 ai_discovery_queries:
   - '"partiful.com/e/" ("Washington" OR "DC" OR "Capitol Hill" OR "K Street") (dinner OR reception OR "happy hour" OR policy OR networking OR conservative OR moderate)'
   - '"lu.ma/" ("Washington, DC" OR "Washington DC") (policy OR defense OR dinner OR reception OR happy hour OR tech OR conservative OR bipartisan)'
   - '"splashthat.com" ("Washington, DC" OR "Washington DC") (reception OR dinner OR summit OR forum OR Politico OR Axios OR Punchbowl)'
-  - 'Washington DC upcoming events (Heritage Foundation OR AEI OR Cato Institute OR Hudson Institute OR Manhattan Institute) RSVP'
+  - 'Washington DC upcoming events (Heritage Foundation OR AEI OR Cato Institute OR Hudson Institute OR Manhattan Institute OR FDD OR IWF) RSVP'
   - 'Washington DC upcoming events (Bipartisan Policy Center OR Atlantic Council OR Economic Club OR U.S. Chamber OR Politico Live OR Punchbowl News OR Axios Live) RSVP'
   - 'Washington DC upcoming conservative OR moderate OR bipartisan reception OR dinner OR gala OR convention RSVP'

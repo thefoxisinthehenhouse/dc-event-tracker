@@ -8,6 +8,7 @@ import uuid
 from datetime import datetime
 from pathlib import Path
 
+from dc_events.ai_discovery import DEFAULT_GEMINI_MODEL, discover_events_with_gemini
 from dc_events.classifier import ET_TZ, enrich_event
 from dc_events.config import (
     DEFAULT_CONFIG_PATH,
@@ -210,6 +211,26 @@ def cmd_list_queries(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_ai_discover(args: argparse.Namespace) -> int:
+    cfg = load_config(Path(args.config) if args.config else DEFAULT_CONFIG_PATH)
+    now = datetime.now(ET_TZ)
+    res = discover_events_with_gemini(
+        model=args.model,
+        include_virtual=args.include_virtual or cfg.include_virtual,
+        now=now,
+    )
+    events = res.pop("events", [])
+    added = 0
+    updated = 0
+    if events:
+        with EventStore(Path(args.db)) as store:
+            added, updated = store.upsert_many(events, now=now)
+    res["added"] = added
+    res["updated"] = updated
+    print(json.dumps(res, indent=2))
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="dc-events", description="DC Moderate, Conservative & Corporate Event Tracker")
     parser.add_argument("--config", default=str(DEFAULT_CONFIG_PATH), help="Path to sources.yaml")
@@ -246,6 +267,11 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_queries = sub.add_parser("list-queries", help="Print configured AI discovery queries")
     p_queries.set_defaults(func=cmd_list_queries)
+
+    p_ai = sub.add_parser("ai-discover", help="Run optional Gemini Google Search grounding discovery (uses GEMINI_API_KEY)")
+    p_ai.add_argument("--model", default=DEFAULT_GEMINI_MODEL, help="Gemini model name")
+    p_ai.add_argument("--include-virtual", action="store_true", help="Include virtual-only events")
+    p_ai.set_defaults(func=cmd_ai_discover)
 
     return parser
 

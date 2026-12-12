@@ -23,22 +23,27 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python 3.11
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
           cache: "pip"
 
       - name: Install dc-events
-        run: pip install -e ".[dev]"
+        run: pip install -e ".[dev,ai]"
 
       - name: Run unit tests
         run: pytest -q
 
       - name: Scan Washington, D.C. event sources
         run: python -m dc_events scan
+
+      - name: Optional Gemini AI Search discovery (Partiful, SplashThat & WAF-blocked orgs)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m dc_events ai-discover
 
       - name: Build interactive index.html dashboard, Markdown & CSV
         run: python -m dc_events digest --mark-seen
@@ -63,10 +68,10 @@ jobs:
           cp digests/latest.md _site/latest.md
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: "_site"
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

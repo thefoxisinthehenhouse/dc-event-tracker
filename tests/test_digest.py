@@ -70,4 +70,8 @@ def test_render_digest_outputs_interactive_dashboard_and_markdown(tmp_path: Path
     assert "Partiful" in html
     assert "https://partiful.com/e/capitol-dinner-2026" in html
     assert "id=\"searchInput\"" in html
+    assert "buildGCalUrl" in html
+    assert "downloadIcs" in html
+    assert "Agenda by Day" in html
+    assert "dc_events_starred_v1" in html
     assert "U.S. Chamber Economic Outlook Forum" in md

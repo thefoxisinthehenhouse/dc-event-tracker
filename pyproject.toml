@@ -21,6 +21,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+ai = [
+    "google-genai>=3.5.0",
+]
 dev = [
     "pytest>=8.2.0",
 ]

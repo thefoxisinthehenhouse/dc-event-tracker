@@ -96,6 +96,12 @@ class StructuredOrgScraper(BaseScraper):
         # 4. Heuristic HTML event card parsing
         card_events = self._parse_html_cards(soup, base_url=base_url, now=now)
 
+        # 4b. Anchor-wrapped event cards (Semafor, Third Way, US Chamber, Manhattan Inst, etc.)
+        if len(card_events) < 3:
+            anchor_events = self._parse_anchor_event_cards(soup, base_url=base_url, now=now)
+            if anchor_events:
+                card_events.extend(anchor_events)
+
         # 5. If cards lack dates or direct RSVP links, follow a bounded set of detail pages
         if client is not None and self.app_config.max_detail_fetches_per_source > 0:
             candidate_links = self._collect_detail_links(soup, base_url=base_url, existing=card_events)
@@ -235,6 +241,96 @@ class StructuredOrgScraper(BaseScraper):
                     source_name=self.source.name,
                     category=self.source.category,
                     description=box_text[:400],
+                ),
+                default_city=self.source.default_city,
+                default_category=self.source.category,
+                candidate_invite_urls=invites,
+                include_virtual=self.app_config.include_virtual,
+                now=now,
+            )
+            if ev:
+                seen_urls.add(href)
+                events.append(ev)
+
+        return events
+
+    def _parse_anchor_event_cards(
+        self,
+        soup: BeautifulSoup,
+        *,
+        base_url: str,
+        now: datetime | None = None,
+    ) -> list[Event]:
+        """Fallback parser for sites that wrap entire event cards in <a> tags."""
+        events: list[Event] = []
+        seen_urls: set[str] = set()
+        skip_titles = {
+            "events",
+            "our events",
+            "upcoming events",
+            "past events",
+            "event series",
+            "all events",
+            "learn more",
+            "read more",
+            "register",
+            "early access",
+        }
+
+        for a in soup.find_all("a", href=True):
+            href = urljoin(base_url, a["href"].strip())
+            if href in seen_urls or not href.startswith(("http://", "https://")):
+                continue
+            lower_href = href.lower()
+            if not any(
+                k in lower_href
+                for k in ("/event/", "/events/", "events.", "splashthat.com", "lu.ma/", "partiful.com/e/", "eventbrite.com/e/")
+            ):
+                continue
+            if any(bad in lower_href for bad in ("/past", "/archive", "/category", "/tag", "/page/", "earlyaccess", "/our-events")):
+                continue
+
+            anchor_text = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
+            if len(anchor_text) < 10:
+                continue
+
+            parent_text = re.sub(r"\s+", " ", a.parent.get_text(" ", strip=True)).strip() if a.parent else anchor_text
+            context_text = anchor_text if len(anchor_text) > 30 else parent_text
+
+            # Date extraction from <time> or regex
+            time_tag = a.find("time") or (a.parent.find("time") if a.parent else None)
+            date_raw = None
+            if time_tag:
+                date_raw = time_tag.get("datetime") or time_tag.get_text(" ", strip=True)
+            if not date_raw:
+                m = DATE_HINT_RE.search(context_text)
+                if m:
+                    date_raw = m.group(0)
+            if not date_raw:
+                continue
+
+            # Extract clean title
+            heading = a.find(["h1", "h2", "h3", "h4", "strong"])
+            if heading:
+                title = re.sub(r"\s+", " ", heading.get_text(" ", strip=True)).strip()
+            else:
+                title = DATE_HINT_RE.sub("", anchor_text)
+                title = re.sub(r"^(?:UPCOMING|EVENT|IN-PERSON|VIRTUAL|HYBRID)\s*[:|-]?\s*", "", title, flags=re.IGNORECASE)
+                title = re.sub(r"\s+", " ", title).strip(" -|·:")
+
+            if len(title) < 8 or title.lower() in skip_titles:
+                continue
+
+            invites = extract_invite_links_from_html(str(a.parent or a), base_url=base_url)
+            ev = enrich_event(
+                Event(
+                    title=title[:180],
+                    start_time=date_raw,  # type: ignore[arg-type]
+                    organizer=self.source.name,
+                    event_url=href,
+                    source_name=self.source.name,
+                    category=self.source.category,
+                    description=context_text[:400],
                 ),
                 default_city=self.source.default_city,
                 default_category=self.source.category,

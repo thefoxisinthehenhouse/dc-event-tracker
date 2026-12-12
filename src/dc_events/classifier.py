@@ -138,6 +138,14 @@ NON_DC_CITY_PATTERNS = [
     r"\bsingapore\b",
     r"\btoronto\b",
     r"\bdubai\b",
+    r"\babu dhabi\b",
+    r"\briyadh\b",
+    r"\bdoha\b",
+    r"\bdavos\b",
+    r"\bmunich\b",
+    r"\bhong kong\b",
+    r"\bsydney\b",
+    r"\bseoul\b",
 ]
 
 VIRTUAL_PATTERNS = [
