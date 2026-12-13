@@ -134,13 +134,18 @@ DASHBOARD_TEMPLATE = r"""<!DOCTYPE html>
     }
 
     .controls-wrap {
-      position: sticky;
-      top: 0;
-      z-index: 20;
+      position: static;
       background: rgba(241, 245, 249, 0.96);
-      backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
       padding: 12px 20px;
+    }
+    @media (min-width: 900px) and (min-height: 720px) {
+      .controls-wrap {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        backdrop-filter: blur(8px);
+      }
     }
     .controls-row {
       display: flex;
@@ -150,6 +155,73 @@ DASHBOARD_TEMPLATE = r"""<!DOCTYPE html>
       margin-bottom: 9px;
     }
     .controls-row:last-child { margin-bottom: 0; }
+    .filter-toggle-btn {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .filter-toggle-btn.has-filters {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: #eff6ff;
+    }
+    .collapsible-filters {
+      display: block;
+    }
+    .back-to-top {
+      position: fixed;
+      right: 16px;
+      bottom: 18px;
+      z-index: 30;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(15, 23, 42, 0.9);
+      color: #fff;
+      padding: 9px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.25);
+      display: none;
+    }
+    .back-to-top.visible { display: inline-flex; align-items: center; gap: 5px; }
+    @media (max-width: 768px) {
+      header { padding: 16px 14px 14px; }
+      h1 { font-size: 22px; margin: 4px 0 2px; }
+      .subtitle { font-size: 12.5px; margin-bottom: 10px; }
+      .stats { gap: 6px; }
+      .stat-pill { padding: 5px 9px; font-size: 12px; }
+      .stat-pill strong { font-size: 13.5px; }
+      .controls-wrap { padding: 10px 14px; }
+      .controls-row { margin-bottom: 8px; }
+      .search-box { flex: 1 1 160px; font-size: 15px; }
+      .filter-toggle-btn { display: inline-flex; }
+      .collapsible-filters { display: none; padding-top: 4px; }
+      .collapsible-filters.open { display: block; }
+      .pill-group {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        width: 100%;
+        padding-bottom: 2px;
+      }
+      .pill-group::-webkit-scrollbar { display: none; }
+      .pill { flex-shrink: 0; }
+      .pill-sep { display: none; }
+      main { padding: 14px 14px 28px; }
+      .grid { grid-template-columns: 1fr; gap: 12px; }
+      .export-links { width: 100%; }
+    }
     .search-box {
       flex: 1 1 250px;
       padding: 8px 13px;
@@ -452,41 +524,44 @@ DASHBOARD_TEMPLATE = r"""<!DOCTYPE html>
   <div class="controls-wrap">
     <div class="container">
       <div class="controls-row">
-        <input id="searchInput" class="search-box" type="search" placeholder="Search events, hosts, venues (e.g. AEI, dinner, Capitol Hill, Luma, Partiful)..." />
-        <select id="sortSelect" class="sort-select" aria-label="Sort events">
-          <option value="soonest">Sort: Soonest First</option>
-          <option value="score">Sort: Top Picks</option>
-          <option value="invites">Sort: Direct Invites First</option>
-        </select>
+        <input id="searchInput" class="search-box" type="search" placeholder="Search events, hosts, venues..." />
+        <button id="filterToggleBtn" class="filter-toggle-btn" type="button" aria-expanded="false" aria-controls="collapsibleFilters">Filters</button>
         <div class="layout-toggle" role="group" aria-label="Layout view">
           <button class="layout-btn active" data-layout="grid">Cards</button>
-          <button class="layout-btn" data-layout="agenda">Agenda by Day</button>
+          <button class="layout-btn" data-layout="agenda">Agenda</button>
         </div>
       </div>
-      <div class="controls-row">
-        <div class="pill-group" id="viewFilters">
-          <button class="pill active" data-view="all">All Upcoming</button>
-          <button class="pill" data-view="new">New Today ({{ new_count }})</button>
-          <button class="pill" data-view="invites">Direct Invites ({{ featured_invite_count }})</button>
-          <button class="pill" data-view="dinners">Dinners, Receptions &amp; Happy Hours</button>
-          <button class="pill" data-view="summits">Conventions &amp; Summits</button>
-          <button class="pill" data-view="saved" id="savedPill">&#9733; Saved (0)</button>
+      <div id="collapsibleFilters" class="collapsible-filters">
+        <div class="controls-row">
+          <select id="sortSelect" class="sort-select" aria-label="Sort events">
+            <option value="soonest">Sort: Soonest First</option>
+            <option value="score">Sort: Top Picks</option>
+            <option value="invites">Sort: Direct Invites First</option>
+          </select>
+          <div class="pill-group" id="viewFilters">
+            <button class="pill active" data-view="all">All Upcoming</button>
+            <button class="pill" data-view="new">New Today ({{ new_count }})</button>
+            <button class="pill" data-view="invites">Direct Invites ({{ featured_invite_count }})</button>
+            <button class="pill" data-view="dinners">Dinners &amp; Receptions</button>
+            <button class="pill" data-view="summits">Conventions &amp; Summits</button>
+            <button class="pill" data-view="saved" id="savedPill">&#9733; Saved (0)</button>
+          </div>
         </div>
-      </div>
-      <div class="controls-row">
-        <div class="pill-group" id="dateFilters">
-          <button class="pill active" data-days="all">Any Date</button>
-          <button class="pill" data-days="7">This Week (7d)</button>
-          <button class="pill" data-days="14">Next 14 Days</button>
-          <button class="pill" data-days="30">Next 30 Days</button>
-        </div>
-        <span class="pill-sep"></span>
-        <div class="pill-group" id="catFilters">
-          <button class="pill active" data-cat="all">All Affiliations</button>
-          <button class="pill" data-cat="conservative">Conservative / Center-Right</button>
-          <button class="pill" data-cat="moderate">Moderate / Bipartisan</button>
-          <button class="pill" data-cat="corporate">Corporate / Media</button>
-          <button class="pill" data-cat="tech_policy">DC Tech &amp; Defense</button>
+        <div class="controls-row">
+          <div class="pill-group" id="dateFilters">
+            <button class="pill active" data-days="all">Any Date</button>
+            <button class="pill" data-days="7">This Week (7d)</button>
+            <button class="pill" data-days="14">Next 14 Days</button>
+            <button class="pill" data-days="30">Next 30 Days</button>
+          </div>
+          <span class="pill-sep"></span>
+          <div class="pill-group" id="catFilters">
+            <button class="pill active" data-cat="all">All Affiliations</button>
+            <button class="pill" data-cat="conservative">Conservative / Center-Right</button>
+            <button class="pill" data-cat="moderate">Moderate / Bipartisan</button>
+            <button class="pill" data-cat="corporate">Corporate / Media</button>
+            <button class="pill" data-cat="tech_policy">DC Tech &amp; Defense</button>
+          </div>
         </div>
       </div>
     </div>
@@ -504,6 +579,8 @@ DASHBOARD_TEMPLATE = r"""<!DOCTYPE html>
       <div id="eventContainer"></div>
     </div>
   </main>
+
+  <button id="backToTopBtn" class="back-to-top" type="button" aria-label="Back to top">&uarr; Top</button>
 
   <footer>
     <div class="container">
@@ -543,6 +620,21 @@ DASHBOARD_TEMPLATE = r"""<!DOCTYPE html>
     const sortSelect = document.getElementById("sortSelect");
     const savedPill = document.getElementById("savedPill");
     const toggleHiddenBtn = document.getElementById("toggleHiddenBtn");
+    const filterToggleBtn = document.getElementById("filterToggleBtn");
+    const collapsibleFilters = document.getElementById("collapsibleFilters");
+    const backToTopBtn = document.getElementById("backToTopBtn");
+
+    function updateFilterBadge() {
+      let activeCount = 0;
+      if (activeView !== "all") activeCount++;
+      if (activeCat !== "all") activeCount++;
+      if (activeDays !== "all") activeCount++;
+      if (sortMode !== "soonest") activeCount++;
+      const isOpen = collapsibleFilters.classList.contains("open");
+      filterToggleBtn.textContent = activeCount > 0 ? `Filters (${activeCount})` : (isOpen ? "Hide Filters" : "Filters");
+      filterToggleBtn.classList.toggle("has-filters", activeCount > 0);
+      filterToggleBtn.setAttribute("aria-expanded", String(isOpen));
+    }
 
     function esc(str) {
       return String(str || "")
@@ -709,6 +801,7 @@ DASHBOARD_TEMPLATE = r"""<!DOCTYPE html>
       const savedCount = EVENTS.filter(ev => starredSet.has(eventKey(ev))).length;
       const hiddenCount = EVENTS.filter(ev => hiddenSet.has(eventKey(ev))).length;
       savedPill.innerHTML = `&#9733; Saved (${savedCount})`;
+      updateFilterBadge();
 
       if (hiddenCount > 0) {
         toggleHiddenBtn.style.display = "inline";
@@ -811,6 +904,19 @@ DASHBOARD_TEMPLATE = r"""<!DOCTYPE html>
 
     searchInput.addEventListener("input", e => { searchTerm = e.target.value; render(); });
     sortSelect.addEventListener("change", e => { sortMode = e.target.value; render(); });
+
+    filterToggleBtn.addEventListener("click", () => {
+      collapsibleFilters.classList.toggle("open");
+      updateFilterBadge();
+    });
+
+    window.addEventListener("scroll", () => {
+      backToTopBtn.classList.toggle("visible", window.scrollY > 360);
+    }, { passive: true });
+
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
 
     render();
   </script>

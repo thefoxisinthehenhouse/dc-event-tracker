@@ -1,52 +1,12 @@
 # DC Events Digest — Saturday, December 12, 2026
 
-**9 new events today** | **0 direct social invites** | **45 total upcoming**
+**0 new events today** | **0 direct social invites** | **45 total upcoming**
 
 
 
 
-## New Conventions, Summits and Corporate Forums (1)
 
-
-- **[A Conversation with Senator Blunt: Congress, the Presidency, and the Shifting Balance of Power](https://carnegieendowment.org/events/2026/12/a-conversation-with-senator-blunt-congress-the-presidency-and-the-shifting-balance-of-power)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Wed, Dec 16 · 11:00 AM ET | **Host:** Carnegie Endowment | **Where:** Washington, DC
-
-
-
-## New Networking Mixers and Roundtables (1)
-
-
-- **[Skip to content](https://rstreet.org/events)** (`Org RSVP` · Conservative / Center-Right)
-  - **When:** Wed, Dec 16 | **Host:** R Street Institute | **Where:** Washington, DC
-
-
-
-## New Think Tank Panels and Policy Briefings (7)
-
-
-- **[After Netanyahu: A Conversation with Anshel Pfeffer](https://carnegieendowment.org/events/2026/12/after-netanyahu-a-conversation-with-anshel-pfeffer)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Tue, Dec 15 · 10:00 AM ET | **Host:** Carnegie Endowment | **Where:** Washington, DC
-
-- **[General Adrian Spain on air superiority in a contested era](https://atlanticcouncil.org/event/general-adrian-spain-on-air-superiority-in-a-contested-era)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Thu, Dec 17 | **Host:** Atlantic Council | **Where:** Washington, DC
-
-- **[Small Business Update: Planning and Insights for 2027](https://uschamber.com/co/events/leadership/small-business-update)** (`Org RSVP` · Corporate / Media)
-  - **When:** Thu, Dec 17 · 12:00 PM ET | **Host:** U.S. Chamber of Commerce | **Where:** Washington, DC
-
-- **[American Pogroms](https://newamerica.org/events/american-pogroms)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Tue, Dec 15 | **Host:** New America | **Where:** Washington, DC
-
-- **[Two Years After Bashar al-Assad's Downfall: Rethinking Border Security in Syria, Lebanon, and Jordan](https://carnegieendowment.org/middle-east/events/2026/12/two-years-after-bashar-al-assads-downfall-rethinking-border-security-in-syria-lebanon-and-jordan)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Wed, Dec 16 · 4:00 PM ET | **Host:** Carnegie Endowment | **Where:** Washington, DC
-
-- **[The Better Animal: A Hopeful Tale of a Future America](https://newamerica.org/events/the-better-animal)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Mon, Jan 11 | **Host:** New America | **Where:** Washington, DC
-
-- **[POSTPONED | The East Wing](https://newamerica.org/events/the-east-wing)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Tue, Jan 26 | **Host:** New America | **Where:** Washington, DC
-
-
-
+_No brand-new D.C. events discovered since the last run._
 
 
 

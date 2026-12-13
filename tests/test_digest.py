@@ -72,6 +72,8 @@ def test_render_digest_outputs_interactive_dashboard_and_markdown(tmp_path: Path
     assert "id=\"searchInput\"" in html
     assert "buildGCalUrl" in html
     assert "downloadIcs" in html
-    assert "Agenda by Day" in html
+    assert "data-layout=\"agenda\"" in html
+    assert "filterToggleBtn" in html
+    assert "backToTopBtn" in html
     assert "dc_events_starred_v1" in html
     assert "U.S. Chamber Economic Outlook Forum" in md
