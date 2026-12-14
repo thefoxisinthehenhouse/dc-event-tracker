@@ -1,12 +1,18 @@
-# DC Events Digest — Saturday, December 12, 2026
+# DC Events Digest — Sunday, December 13, 2026
 
-**0 new events today** | **0 direct social invites** | **45 total upcoming**
-
-
+**1 new events today** | **0 direct social invites** | **46 total upcoming**
 
 
 
-_No brand-new D.C. events discovered since the last run._
+
+## New Think Tank Panels and Policy Briefings (1)
+
+
+- **[Nationwide Events](https://americasfuture.org/events/af-detroit-christmas-volunteer-event)** (`Org RSVP` · Conservative / Center-Right)
+  - **When:** Sat, Dec 19 | **Host:** America's Future | **Where:** Washington, DC
+
+
+
 
 
 
