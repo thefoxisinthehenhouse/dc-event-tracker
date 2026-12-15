@@ -1,15 +1,45 @@
-# DC Events Digest — Sunday, December 13, 2026
+# DC Events Digest — Tuesday, December 15, 2026
 
-**1 new events today** | **0 direct social invites** | **46 total upcoming**
-
-
+**6 new events today** | **1 direct social invites** | **45 total upcoming**
 
 
-## New Think Tank Panels and Policy Briefings (1)
+## Featured Direct Invites (Partiful / Luma / Splash / Eventbrite)
 
 
-- **[Nationwide Events](https://americasfuture.org/events/af-detroit-christmas-volunteer-event)** (`Org RSVP` · Conservative / Center-Right)
-  - **When:** Sat, Dec 19 | **Host:** America's Future | **Where:** Washington, DC
+- **[Civic Tech DC Project Night](https://lu.ma/p9wh125a)** (`Luma` · DC Tech & Defense Policy · Event)
+  - **When:** Wed, Jan 13 · 6:00 PM ET | **Host:** Nick Stoler | **Where:** Virtru, Washington, District of Columbia
+
+
+
+
+
+## New Dinners, Receptions and Happy Hours (2)
+
+
+- **[DC Young Lawyer Holiday Party](https://fedsoc.org/events/dc-young-lawyer-holiday-party/registercheckguest)** (`Org RSVP` · Conservative / Center-Right)
+  - **When:** Wed, Dec 16 · 6:00 PM ET | **Host:** Federalist Society | **Where:** Washington, DC
+
+- **[2026 Milwaukee Christmas Party](https://fedsoc.org/events/2026-milwaukee-christmas-event/registercheckguest)** (`Org RSVP` · Conservative / Center-Right)
+  - **When:** Wed, Dec 16 · 6:30 PM ET | **Host:** Federalist Society | **Where:** Washington, DC
+
+
+
+## New Networking Mixers and Roundtables (1)
+
+
+- **[Powering America: Planning, Pricing, and Partnerships](https://csis.org/events/powering-america-planning-pricing-and-partnerships)** (`Org RSVP` · Corporate / Media)
+  - **When:** Fri, Dec 18 | **Host:** CSIS | **Where:** Washington, DC
+
+
+
+## New Think Tank Panels and Policy Briefings (2)
+
+
+- **[The Future of the U.S.–ROK Economic Alliance, Featuring Senator Andy Kim (D-NJ) | Betting on America](https://csis.org/events/future-us-rok-economic-alliance-featuring-senator-andy-kim-d-nj-betting-america)** (`Org RSVP` · Moderate / Bipartisan)
+  - **When:** Wed, Dec 16 | **Host:** CSIS | **Where:** Washington, DC
+
+- **[Space “Year in Review”: A 2026 Recap and 2027 Outlook](https://csis.org/events/space-year-review-2026-recap-and-2027-outlook)** (`Org RSVP` · Moderate / Bipartisan)
+  - **When:** Thu, Dec 17 | **Host:** CSIS | **Where:** Washington, DC
 
 
 
@@ -18,20 +48,6 @@
 
 ## Coming Up in the Next 7 Days
 
-
-- **Mon, Dec 14** — [DC Media Diversity Happy Hour & Mixer 2026](https://eventbrite.com/e/dc-media-diversity-happy-hour-mixer-2026-tickets-2005796043962) (Eventbrite DC Business & Networking, `Eventbrite`, Corporate / Media)
-
-- **Mon, Dec 14** — [Managing Data Center Water Use: Impacts and Best Practices](https://csis.org/events/managing-data-center-water-use-impacts-and-best-practices) (CSIS, `Org RSVP`, Moderate / Bipartisan)
-
-- **Mon, Dec 14** — [Once “Inconceivable!”: Reflections on Space Warfare with Gen. Stephen N. Whiting, Commander of U.S. Space Command](https://csis.org/events/once-inconceivable-reflections-space-warfare-gen-stephen-n-whiting-commander-us-space) (CSIS, `Org RSVP`, Moderate / Bipartisan)
-
-- **Mon, Dec 14 · 6:00 PM ET** — [2026 Triangle Holiday & Networking Social](https://fedsoc.org/events/2026-triangle-holiday-networking-social/registercheckguest) (Federalist Society, `Org RSVP`, Conservative / Center-Right)
-
-- **Mon, Dec 14 · 6:00 PM ET** — [DMV Startup & AI Community - EOY Gathering (yes, indoors)](https://lu.ma/8u7dagaj) (Amir Feizpour, `Luma`, DC Tech & Defense Policy)
-
-- **Tue, Dec 15** — [Ocean Security and Human Rights Forum](https://csis.org/events/ocean-security-human-rights-forum-2026) (CSIS, `Org RSVP`, Moderate / Bipartisan)
-
-- **Tue, Dec 15** — [American Pogroms](https://newamerica.org/events/american-pogroms) (New America, `Org RSVP`, Moderate / Bipartisan)
 
 - **Tue, Dec 15 · 10:00 AM ET** — [After Netanyahu: A Conversation with Anshel Pfeffer](https://carnegieendowment.org/events/2026/12/after-netanyahu-a-conversation-with-anshel-pfeffer) (Carnegie Endowment, `Org RSVP`, Moderate / Bipartisan)
 
@@ -51,6 +67,8 @@
 
 - **Wed, Dec 16** — [Food Security in the United States: Findings and Implications of the 2026 CSIS-Gallup U.S. Food Security Survey](https://csis.org/events/food-security-united-states-findings-and-implications-2026-csis-gallup-us-food-security) (CSIS, `Org RSVP`, Moderate / Bipartisan)
 
+- **Wed, Dec 16** — [The Future of the U.S.–ROK Economic Alliance, Featuring Senator Andy Kim (D-NJ) | Betting on America](https://csis.org/events/future-us-rok-economic-alliance-featuring-senator-andy-kim-d-nj-betting-america) (CSIS, `Org RSVP`, Moderate / Bipartisan)
+
 - **Wed, Dec 16 · 10:00 AM ET** — [DC Founders & Funders Open House](https://lu.ma/b0eard2y) (STATION DC, `Luma`, DC Tech & Defense Policy)
 
 - **Wed, Dec 16 · 11:00 AM ET** — [A Conversation with Senator Blunt: Congress, the Presidency, and the Shifting Balance of Power](https://carnegieendowment.org/events/2026/12/a-conversation-with-senator-blunt-congress-the-presidency-and-the-shifting-balance-of-power) (Carnegie Endowment, `Org RSVP`, Moderate / Bipartisan)
@@ -61,13 +79,25 @@
 
 - **Wed, Dec 16 · 5:00 PM ET** — [The Future of Free Enterprise and Limited Government: A Conversation with Senator Rand Paul (Reception to Follow)](https://cato.org/events) (Cato Institute, `Org RSVP`, Conservative / Center-Right)
 
+- **Wed, Dec 16 · 6:00 PM ET** — [DC Young Lawyer Holiday Party](https://fedsoc.org/events/dc-young-lawyer-holiday-party/registercheckguest) (Federalist Society, `Org RSVP`, Conservative / Center-Right)
+
 - **Wed, Dec 16 · 6:00 PM ET** — [Advisory Council Reception with Congressman Ron Estes](https://dcgop.com/event/advisory-council-reception-with-congressman-ron-estes) (DC GOP, `Org RSVP`, Conservative / Center-Right)
+
+- **Wed, Dec 16 · 6:30 PM ET** — [2026 Milwaukee Christmas Party](https://fedsoc.org/events/2026-milwaukee-christmas-event/registercheckguest) (Federalist Society, `Org RSVP`, Conservative / Center-Right)
 
 - **Thu, Dec 17** — [Stablecoins: What purpose are they serving and what happens if they go awry?](https://brookings.edu/events/stablecoins-what-purpose-are-they-serving-and-what-happens-if-they-go-awry) (Brookings Institution, `Org RSVP`, Moderate / Bipartisan)
 
 - **Thu, Dec 17** — [Confrontation in Beirut: What's Next for Lebanon's Sovereignty Agenda?](https://csis.org/events/confrontation-beirut-whats-next-lebanons-sovereignty-agenda) (CSIS, `Org RSVP`, Moderate / Bipartisan)
 
 - **Thu, Dec 17** — [Mapping North Korean Forced Labor in Global Supply Chains](https://csis.org/events/mapping-north-korean-forced-labor-global-supply-chains) (CSIS, `Org RSVP`, Moderate / Bipartisan)
+
+- **Thu, Dec 17** — [General Adrian Spain on air superiority in a contested era](https://atlanticcouncil.org/event/general-adrian-spain-on-air-superiority-in-a-contested-era) (Atlantic Council, `Org RSVP`, Moderate / Bipartisan)
+
+- **Thu, Dec 17** — [Space “Year in Review”: A 2026 Recap and 2027 Outlook](https://csis.org/events/space-year-review-2026-recap-and-2027-outlook) (CSIS, `Org RSVP`, Moderate / Bipartisan)
+
+- **Thu, Dec 17 · 12:00 PM ET** — [Small Business Update: Planning and Insights for 2027](https://uschamber.com/co/events/leadership/small-business-update) (U.S. Chamber of Commerce, `Org RSVP`, Corporate / Media)
+
+- **Thu, Dec 17 · 6:00 PM ET** — [DC GOP Christmas Party](https://dcgop.com/event/dc-gop-christmas-party) (DC GOP, `Org RSVP`, Conservative / Center-Right)
 
 
 
