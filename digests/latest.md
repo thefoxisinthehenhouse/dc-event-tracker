@@ -1,14 +1,6 @@
-# DC Events Digest — Tuesday, December 15, 2026
+# DC Events Digest — Wednesday, December 16, 2026
 
-**6 new events today** | **1 direct social invites** | **45 total upcoming**
-
-
-## Featured Direct Invites (Partiful / Luma / Splash / Eventbrite)
-
-
-- **[Civic Tech DC Project Night](https://lu.ma/p9wh125a)** (`Luma` · DC Tech & Defense Policy · Event)
-  - **When:** Wed, Jan 13 · 6:00 PM ET | **Host:** Nick Stoler | **Where:** Virtru, Washington, District of Columbia
-
+**5 new events today** | **0 direct social invites** | **44 total upcoming**
 
 
 
@@ -16,30 +8,25 @@
 ## New Dinners, Receptions and Happy Hours (2)
 
 
-- **[DC Young Lawyer Holiday Party](https://fedsoc.org/events/dc-young-lawyer-holiday-party/registercheckguest)** (`Org RSVP` · Conservative / Center-Right)
+- **[2026 Knoxville Christmas Party](https://fedsoc.org/events/2026-knoxville-christmas-party/registercheckguest)** (`Org RSVP` · Conservative / Center-Right)
   - **When:** Wed, Dec 16 · 6:00 PM ET | **Host:** Federalist Society | **Where:** Washington, DC
 
-- **[2026 Milwaukee Christmas Party](https://fedsoc.org/events/2026-milwaukee-christmas-event/registercheckguest)** (`Org RSVP` · Conservative / Center-Right)
-  - **When:** Wed, Dec 16 · 6:30 PM ET | **Host:** Federalist Society | **Where:** Washington, DC
+- **[Colorado Federalist Society Christmas Party 2026](https://fedsoc.org/events/colorado-federalist-society-christmas-party-2026/registercheckguest)** (`Org RSVP` · Conservative / Center-Right)
+  - **When:** Thu, Dec 17 · 8:00 PM ET | **Host:** Federalist Society | **Where:** Washington, DC
 
 
 
-## New Networking Mixers and Roundtables (1)
+## New Think Tank Panels and Policy Briefings (3)
 
 
-- **[Powering America: Planning, Pricing, and Partnerships](https://csis.org/events/powering-america-planning-pricing-and-partnerships)** (`Org RSVP` · Corporate / Media)
-  - **When:** Fri, Dec 18 | **Host:** CSIS | **Where:** Washington, DC
+- **[Cutting government: The right way and the wrong way](https://brookings.edu/events/cutting-government-the-right-way-and-the-wrong-way)** (`Org RSVP` · Moderate / Bipartisan)
+  - **When:** Thu, Jan 07 | **Host:** Brookings Institution | **Where:** Washington, DC
 
+- **[Cato on Tour: Sarasota](https://register.cato.org/sarasota2027)** (`Org RSVP` · Conservative / Center-Right)
+  - **When:** Thu, Jan 07 · 11:30 AM ET | **Host:** Cato Institute | **Where:** Sarasota Yacht Club / 1100 John Ringling Blvd / Sarasota / FL 34236
 
-
-## New Think Tank Panels and Policy Briefings (2)
-
-
-- **[The Future of the U.S.–ROK Economic Alliance, Featuring Senator Andy Kim (D-NJ) | Betting on America](https://csis.org/events/future-us-rok-economic-alliance-featuring-senator-andy-kim-d-nj-betting-america)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Wed, Dec 16 | **Host:** CSIS | **Where:** Washington, DC
-
-- **[Space “Year in Review”: A 2026 Recap and 2027 Outlook](https://csis.org/events/space-year-review-2026-recap-and-2027-outlook)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Thu, Dec 17 | **Host:** CSIS | **Where:** Washington, DC
+- **[China’s global ambitions and the future of the international order](https://brookings.edu/events/chinas-global-ambitions-and-the-future-of-the-international-order)** (`Org RSVP` · Moderate / Bipartisan)
+  - **When:** Tue, Jan 12 | **Host:** Brookings Institution | **Where:** Washington, DC
 
 
 
@@ -48,18 +35,6 @@
 
 ## Coming Up in the Next 7 Days
 
-
-- **Tue, Dec 15 · 10:00 AM ET** — [After Netanyahu: A Conversation with Anshel Pfeffer](https://carnegieendowment.org/events/2026/12/after-netanyahu-a-conversation-with-anshel-pfeffer) (Carnegie Endowment, `Org RSVP`, Moderate / Bipartisan)
-
-- **Tue, Dec 15 · 10:30 AM ET** — [Pagination](https://hudson.org/events/americas-opportunity-middle-east-conversation-senator-tim-sheehy) (Hudson Institute, `Org RSVP`, Conservative / Center-Right)
-
-- **Tue, Dec 15 · 1:00 PM ET** — [Who Watches the Banks’ Watchdog?](https://register.cato.org/who-watches-banks-watchdog/register) (Cato Institute, `Org RSVP`, Conservative / Center-Right)
-
-- **Tue, Dec 15 · 1:30 PM ET** — [Energy Dominance and American Strength: A Conversation with Deputy Secretary of Energy James P. Danly](https://hudson.org/webform/event_registration_in_person_vir?source_entity_id=52960&source_entity_type=node&title=Energy+Dominance+and+American+Strength%3A+A+Conversation+with+Deputy+Secretary+of+Energy+James+P.+Danly+&url=https%3A%2F%2Fwww.hudson.org%2Fevents%2Fenergy-dominance-american-strength-conversation-deputy-secretary-energy-james-p-danly) (Hudson Institute, `Org RSVP`, Conservative / Center-Right)
-
-- **Tue, Dec 15 · 3:00 PM ET** — [Strengthening the Low-Income Housing Tax Credit: Challenges and Solutions](https://bipartisanpolicy.org/event/strengthening-the-low-income-housing-tax-credit-challenges-and-solutions) (Bipartisan Policy Center (BPC), `Org RSVP`, Moderate / Bipartisan)
-
-- **Tue, Dec 15 · 6:00 PM ET** — [Defense Tech DC 022](https://lu.ma/dtdc022) (Margaret Roth, `Luma`, DC Tech & Defense Policy)
 
 - **Wed, Dec 16** — [Holiday Ales & Liberty Tales 2026](https://rstreet.org/events/holiday-ales-liberty-tales-2026) (R Street Institute, `Org RSVP`, Conservative / Center-Right)
 
@@ -81,6 +56,8 @@
 
 - **Wed, Dec 16 · 6:00 PM ET** — [DC Young Lawyer Holiday Party](https://fedsoc.org/events/dc-young-lawyer-holiday-party/registercheckguest) (Federalist Society, `Org RSVP`, Conservative / Center-Right)
 
+- **Wed, Dec 16 · 6:00 PM ET** — [2026 Knoxville Christmas Party](https://fedsoc.org/events/2026-knoxville-christmas-party/registercheckguest) (Federalist Society, `Org RSVP`, Conservative / Center-Right)
+
 - **Wed, Dec 16 · 6:00 PM ET** — [Advisory Council Reception with Congressman Ron Estes](https://dcgop.com/event/advisory-council-reception-with-congressman-ron-estes) (DC GOP, `Org RSVP`, Conservative / Center-Right)
 
 - **Wed, Dec 16 · 6:30 PM ET** — [2026 Milwaukee Christmas Party](https://fedsoc.org/events/2026-milwaukee-christmas-event/registercheckguest) (Federalist Society, `Org RSVP`, Conservative / Center-Right)
@@ -99,7 +76,17 @@
 
 - **Thu, Dec 17 · 6:00 PM ET** — [DC GOP Christmas Party](https://dcgop.com/event/dc-gop-christmas-party) (DC GOP, `Org RSVP`, Conservative / Center-Right)
 
+- **Thu, Dec 17 · 8:00 PM ET** — [Colorado Federalist Society Christmas Party 2026](https://fedsoc.org/events/colorado-federalist-society-christmas-party-2026/registercheckguest) (Federalist Society, `Org RSVP`, Conservative / Center-Right)
+
+- **Fri, Dec 18** — [Washington DC Healthcare, Pharma & Business Networking Event](https://eventbrite.ca/e/washington-dc-healthcare-pharma-business-networking-event-tickets-2004713761827) (Eventbrite DC Conservative & Policy, `Eventbrite`, Conservative / Center-Right)
+
+- **Fri, Dec 18** — [Powering America: Planning, Pricing, and Partnerships](https://csis.org/events/powering-america-planning-pricing-and-partnerships) (CSIS, `Org RSVP`, Corporate / Media)
+
+- **Sat, Dec 19** — [Nationwide Events](https://americasfuture.org/events/af-detroit-christmas-volunteer-event) (America's Future, `Org RSVP`, Conservative / Center-Right)
+
+- **Mon, Dec 21 · 10:00 AM ET** — [The Miami G20 and the Geopolitics of Eurasia: Kazakhstan’s Central Role](https://hudson.org/webform/event_registration_in_person_vir?source_entity_id=53066&source_entity_type=node&title=The+Miami+G20+and+the+Geopolitics+of+Eurasia%3A+Kazakhstan%E2%80%99s+Central+Role&url=https%3A%2F%2Fwww.hudson.org%2Fevents%2Fmiami-g20-geopolitics-eurasia-kazakhstans-central-role) (Hudson Institute, `Org RSVP`, Conservative / Center-Right)
+
 
 
 ---
-_Source scan health: 27/38 direct web sources OK._
+_Source scan health: 26/38 direct web sources OK._
