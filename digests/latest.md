@@ -1,23 +1,40 @@
-# DC Events Digest — Wednesday, December 16, 2026
+# DC Events Digest — Thursday, December 17, 2026
 
-**2 new events today** | **0 direct social invites** | **39 total upcoming**
-
-
-
-
-## New Conventions, Summits and Corporate Forums (1)
-
-
-- **[2027 Critical Minerals Supply Chains Summit](https://atlanticcouncil.org/event/2027-critical-minerals-supply-chains-summit)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Thu, Jan 28 | **Host:** Atlantic Council | **Where:** Washington, DC
+**6 new events today** | **0 direct social invites** | **34 total upcoming**
 
 
 
-## New Think Tank Panels and Policy Briefings (1)
+
+## New Conventions, Summits and Corporate Forums (2)
 
 
-- **[All About the Base | Industrial Base Trends: 2026](https://csis.org/events/all-about-base-industrial-base-trends-2026)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Mon, Dec 21 | **Host:** CSIS | **Where:** Washington, DC
+- **[Cato Tech Summit 2027](https://register.cato.org/tech-summit-2027)** (`Org RSVP` · Conservative / Center-Right)
+  - **When:** Thu, Jan 28 · 9:00 AM ET | **Host:** Cato Institute | **Where:** Cato Institute / 1000 Massachusetts Ave / NW / Washington / DC
+
+- **[Making Room for Growth in the 120th Congress](https://cei.org/event/making-room-for-growth-in-the-120th-congress)** (`Org RSVP` · Conservative / Center-Right)
+  - **When:** Tue, Jan 26 | **Host:** Competitive Enterprise Institute (CEI) | **Where:** Washington, DC
+
+
+
+## New Networking Mixers and Roundtables (1)
+
+
+- **[Antitrust Federalism and the Framers’ Vision for a Compound Republic](https://events.zoom.us/ev/AoilkkQZge-bPPSmTUe1mKrM5sNOGOt2Xds_HTlMLrtkfMThJm1u~Ao8_2vJKNN2sCtI6mFW1Q4cGtnmwA30kpH3eD6IytgJBHiZfbUmzLMoSvvYwcn7dFPwCz1IDxrblFtv-AN9qyGnEqw)** (`Org RSVP` · Conservative / Center-Right)
+  - **When:** Mon, Dec 21 · 12:00 PM ET | **Host:** Federalist Society | **Where:** Washington, DC
+
+
+
+## New Think Tank Panels and Policy Briefings (3)
+
+
+- **[Why AI Could Be Development's Best Tool](https://csis.org/events/why-ai-could-be-developments-best-tool)** (`Org RSVP` · Moderate / Bipartisan)
+  - **When:** Tue, Dec 22 | **Host:** CSIS | **Where:** Washington, DC
+
+- **[Come and Take It: Nine Justices, One Rifle, and the Second Amendment](https://fedsoc.org/events/come-and-take-it-nine-justices-one-rifle-and-the-second-amendment/registercheckguest)** (`Org RSVP` · Conservative / Center-Right)
+  - **When:** Wed, Jan 06 · 1:00 PM ET | **Host:** Federalist Society | **Where:** Washington, DC
+
+- **[NPC Headliner: Heritage Foundation President Kevin Roberts | Live @10am](https://press.org/events/npc-headliners-kevin-roberts)** (`Org RSVP` · Corporate / Media)
+  - **When:** Date TBD | **Host:** National Press Club | **Where:** Washington, DC
 
 
 
@@ -26,28 +43,6 @@
 
 ## Coming Up in the Next 7 Days
 
-
-- **Wed, Dec 16 · 4:00 PM ET** — [Two Years After Bashar al-Assad's Downfall: Rethinking Border Security in Syria, Lebanon, and Jordan](https://carnegieendowment.org/middle-east/events/2026/12/two-years-after-bashar-al-assads-downfall-rethinking-border-security-in-syria-lebanon-and-jordan) (Carnegie Endowment, `Org RSVP`, Moderate / Bipartisan)
-
-- **Wed, Dec 16 · 5:00 PM ET** — [The Future of Free Enterprise and Limited Government: A Conversation with Senator Rand Paul (Reception to Follow)](https://cato.org/events) (Cato Institute, `Org RSVP`, Conservative / Center-Right)
-
-- **Wed, Dec 16 · 6:00 PM ET** — [DC Young Lawyer Holiday Party](https://fedsoc.org/events/dc-young-lawyer-holiday-party/registercheckguest) (Federalist Society, `Org RSVP`, Conservative / Center-Right)
-
-- **Wed, Dec 16 · 6:00 PM ET** — [2026 Knoxville Christmas Party](https://fedsoc.org/events/2026-knoxville-christmas-party/registercheckguest) (Federalist Society, `Org RSVP`, Conservative / Center-Right)
-
-- **Wed, Dec 16 · 6:00 PM ET** — [Advisory Council Reception with Congressman Ron Estes](https://dcgop.com/event/advisory-council-reception-with-congressman-ron-estes) (DC GOP, `Org RSVP`, Conservative / Center-Right)
-
-- **Wed, Dec 16 · 6:30 PM ET** — [2026 Milwaukee Christmas Party](https://fedsoc.org/events/2026-milwaukee-christmas-event/registercheckguest) (Federalist Society, `Org RSVP`, Conservative / Center-Right)
-
-- **Thu, Dec 17** — [Stablecoins: What purpose are they serving and what happens if they go awry?](https://brookings.edu/events/stablecoins-what-purpose-are-they-serving-and-what-happens-if-they-go-awry) (Brookings Institution, `Org RSVP`, Moderate / Bipartisan)
-
-- **Thu, Dec 17** — [Confrontation in Beirut: What's Next for Lebanon's Sovereignty Agenda?](https://csis.org/events/confrontation-beirut-whats-next-lebanons-sovereignty-agenda) (CSIS, `Org RSVP`, Moderate / Bipartisan)
-
-- **Thu, Dec 17** — [Mapping North Korean Forced Labor in Global Supply Chains](https://csis.org/events/mapping-north-korean-forced-labor-global-supply-chains) (CSIS, `Org RSVP`, Moderate / Bipartisan)
-
-- **Thu, Dec 17** — [General Adrian Spain on air superiority in a contested era](https://atlanticcouncil.org/event/general-adrian-spain-on-air-superiority-in-a-contested-era) (Atlantic Council, `Org RSVP`, Moderate / Bipartisan)
-
-- **Thu, Dec 17** — [Space “Year in Review”: A 2026 Recap and 2027 Outlook](https://csis.org/events/space-year-review-2026-recap-and-2027-outlook) (CSIS, `Org RSVP`, Moderate / Bipartisan)
 
 - **Thu, Dec 17 · 12:00 PM ET** — [Small Business Update: Planning and Insights for 2027](https://uschamber.com/co/events/leadership/small-business-update) (U.S. Chamber of Commerce, `Org RSVP`, Corporate / Media)
 
@@ -65,7 +60,11 @@
 
 - **Mon, Dec 21 · 10:00 AM ET** — [The Miami G20 and the Geopolitics of Eurasia: Kazakhstan’s Central Role](https://hudson.org/webform/event_registration_in_person_vir?source_entity_id=53066&source_entity_type=node&title=The+Miami+G20+and+the+Geopolitics+of+Eurasia%3A+Kazakhstan%E2%80%99s+Central+Role&url=https%3A%2F%2Fwww.hudson.org%2Fevents%2Fmiami-g20-geopolitics-eurasia-kazakhstans-central-role) (Hudson Institute, `Org RSVP`, Conservative / Center-Right)
 
+- **Mon, Dec 21 · 12:00 PM ET** — [Antitrust Federalism and the Framers’ Vision for a Compound Republic](https://events.zoom.us/ev/AoilkkQZge-bPPSmTUe1mKrM5sNOGOt2Xds_HTlMLrtkfMThJm1u~Ao8_2vJKNN2sCtI6mFW1Q4cGtnmwA30kpH3eD6IytgJBHiZfbUmzLMoSvvYwcn7dFPwCz1IDxrblFtv-AN9qyGnEqw) (Federalist Society, `Org RSVP`, Conservative / Center-Right)
+
+- **Tue, Dec 22** — [Why AI Could Be Development's Best Tool](https://csis.org/events/why-ai-could-be-developments-best-tool) (CSIS, `Org RSVP`, Moderate / Bipartisan)
+
 
 
 ---
-_Source scan health: 25/38 direct web sources OK._
+_Source scan health: 24/38 direct web sources OK._
