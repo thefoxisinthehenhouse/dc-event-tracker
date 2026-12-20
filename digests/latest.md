@@ -1,43 +1,23 @@
-# DC Events Digest — Saturday, December 19, 2026
+# DC Events Digest — Sunday, December 20, 2026
 
-**7 new events today** | **6 direct social invites** | **40 total upcoming**
+**2 new events today** | **1 direct social invites** | **42 total upcoming**
 
 
 ## Featured Direct Invites (Partiful / Luma / Splash / Eventbrite)
 
 
-- **[New Year's Eve MASQUERADE ROYALE Gala At La Vie](https://eventbrite.com/e/new-years-eve-masquerade-royale-gala-at-la-vie-tickets-2006035488146)** (`Eventbrite` · Conservative / Center-Right · Dinner / Reception / Happy Hour)
-  - **When:** Thu, Dec 31 | **Host:** Eventbrite DC Conservative & Policy | **Where:** La Vie, 88 District Square Southwest, Washington, DC, 20024
-  - C'est La Vie!
-
-- **[EPI Reception](https://eventbrite.com/e/epi-reception-tickets-2006228619808)** (`Eventbrite` · Conservative / Center-Right · Dinner / Reception / Happy Hour)
-  - **When:** Mon, Jan 04 | **Host:** Eventbrite DC Conservative & Policy | **Where:** Marriott Marquis Washington, DC, 901 Massachusetts Avenue Northwest, Washington, DC, 20001
-  - Join us for Economic Policy Institute's Reception at the 2027 ASSA Annual Meeting
-
-- **[January Wonky China - Ali Wyne, International Crisis Group](https://eventbrite.com/e/january-wonky-china-ali-wyne-international-crisis-group-tickets-2005965866907)** (`Eventbrite` · Conservative / Center-Right · Dinner / Reception / Happy Hour)
-  - **When:** Wed, Jan 06 | **Host:** Eventbrite DC Conservative & Policy | **Where:** 1200 19th St NW, 1200 19th Street Northwest, Washington, DC, 20036
-  - Join us for our monthly gathering of China experts, and policy people, with happy hour specials. Register for complimentary appetizers.
-
-- **[PlanNet Marketing Maryland Weekly Briefing](https://eventbrite.com/e/plannet-marketing-maryland-weekly-briefing-tickets-1983981896259)** (`Eventbrite` · Corporate / Media · Panel / Policy Briefing)
-  - **When:** Thu, Dec 24 | **Host:** Eventbrite DC Business & Networking | **Where:** Harborside Hotel, 6400 Oxon Hill Road, Oxon Hill, MD, 20745
-  - Join the top leaders in PlanNet Marketing's Maryland market for a powerful business presentation & training to make you business successful!
-
-- **[2027 DEFENSE OUTLOOK SUMMIT](https://eventbrite.com/e/2027-defense-outlook-summit-registration-2004489655519)** (`Eventbrite` · Corporate / Media · Convention / Summit)
-  - **When:** Tue, Jan 19 | **Host:** Eventbrite DC Business & Networking | **Where:** National Press Club, 529 14th Street Northwest, Washington, DC, 20045
-  - You are invited to attend the 4th Annual Defense Outlook Summit on January 19 - 20, 2027 in Washington, D.C., hosted by DLF.
-
-- **[Change by Design: Building Change Management Into the Initiative from Day 1](https://eventbrite.com/e/change-by-design-building-change-management-into-the-initiative-from-day-1-tickets-2002102751224)** (`Eventbrite` · Moderate / Bipartisan · Event)
-  - **When:** Wed, Jan 20 | **Host:** Eventbrite DC Government & Politics | **Where:** National Law Enforcement Museum, 444 E Street, NW, Washington, DC, 20001
-  - A collaborative government + industry workshop on moving change management from late-stage support to an embedded strategic capability.
+- **[February DC Food Policy Council Meeting](https://eventbrite.com/e/february-dc-food-policy-council-meeting-tickets-2005788386057)** (`Eventbrite` · Conservative / Center-Right · Panel / Policy Briefing)
+  - **When:** Wed, Feb 03 | **Host:** Eventbrite DC Conservative & Policy | **Where:** Dorothy I. Height/Benning Neighborhood Library, 3935 Benning Road Northeast, Washington, DC, 20019
+  - Join the DC Food Policy Council's bimonthly public meetings to learn about relevant food system policies and programs.
 
 
 
 
-## New Think Tank Panels and Policy Briefings (1)
+## New Dinners, Receptions and Happy Hours (1)
 
 
-- **[Iraq’s digital transformation](https://atlanticcouncil.org/event/iraqs-digital-transformation)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Tue, Feb 02 | **Host:** Atlantic Council | **Where:** Washington, DC
+- **[Naples Luncheon feat. Wayne Crews](https://cei.org/event/naples-luncheon-feat-wayne-crews)** (`Org RSVP` · Conservative / Center-Right)
+  - **When:** Wed, Feb 03 | **Host:** Competitive Enterprise Institute (CEI) | **Where:** Washington, DC
 
 
 
@@ -66,4 +46,4 @@
 
 
 ---
-_Source scan health: 29/38 direct web sources OK._
+_Source scan health: 24/38 direct web sources OK._
