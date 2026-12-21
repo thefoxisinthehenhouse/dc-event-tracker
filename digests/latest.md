@@ -1,14 +1,6 @@
-# DC Events Digest — Sunday, December 20, 2026
+# DC Events Digest — Monday, December 21, 2026
 
-**2 new events today** | **1 direct social invites** | **42 total upcoming**
-
-
-## Featured Direct Invites (Partiful / Luma / Splash / Eventbrite)
-
-
-- **[February DC Food Policy Council Meeting](https://eventbrite.com/e/february-dc-food-policy-council-meeting-tickets-2005788386057)** (`Eventbrite` · Conservative / Center-Right · Panel / Policy Briefing)
-  - **When:** Wed, Feb 03 | **Host:** Eventbrite DC Conservative & Policy | **Where:** Dorothy I. Height/Benning Neighborhood Library, 3935 Benning Road Northeast, Washington, DC, 20019
-  - Join the DC Food Policy Council's bimonthly public meetings to learn about relevant food system policies and programs.
+**3 new events today** | **0 direct social invites** | **41 total upcoming**
 
 
 
@@ -16,8 +8,19 @@
 ## New Dinners, Receptions and Happy Hours (1)
 
 
-- **[Naples Luncheon feat. Wayne Crews](https://cei.org/event/naples-luncheon-feat-wayne-crews)** (`Org RSVP` · Conservative / Center-Right)
-  - **When:** Wed, Feb 03 | **Host:** Competitive Enterprise Institute (CEI) | **Where:** Washington, DC
+- **[Principles and goals for Social Security: A conference in honor of Henry Aaron](https://brookings.edu/events/principles-and-goals-for-social-security-a-conference-in-honor-of-henry-aaron)** (`Org RSVP` · Moderate / Bipartisan)
+  - **When:** Thu, Jan 28 | **Host:** Brookings Institution | **Where:** Washington, DC
+
+
+
+## New Think Tank Panels and Policy Briefings (2)
+
+
+- **[Terms of Connection: A New Large Load Energy Strategy](https://csis.org/events/terms-connection-new-large-load-energy-strategy)** (`Org RSVP` · Moderate / Bipartisan)
+  - **When:** Tue, Jan 05 | **Host:** CSIS | **Where:** Washington, DC
+
+- **[The Interrogation of Saddam Hussein](https://newamerica.org/events/the-interrogation-of-saddam-hussein)** (`Org RSVP` · Moderate / Bipartisan)
+  - **When:** Thu, Feb 04 | **Host:** New America | **Where:** Washington, DC
 
 
 
@@ -26,14 +29,6 @@
 
 ## Coming Up in the Next 7 Days
 
-
-- **Mon, Dec 21** — [The Impossible State Live Podcast: U.S.-Korea Summit at Mar-a-Lago](https://csis.org/events/impossible-state-live-podcast-us-korea-summit-mar-lago) (CSIS, `Org RSVP`, Moderate / Bipartisan)
-
-- **Mon, Dec 21** — [All About the Base | Industrial Base Trends: 2026](https://csis.org/events/all-about-base-industrial-base-trends-2026) (CSIS, `Org RSVP`, Moderate / Bipartisan)
-
-- **Mon, Dec 21 · 10:00 AM ET** — [The Miami G20 and the Geopolitics of Eurasia: Kazakhstan’s Central Role](https://hudson.org/webform/event_registration_in_person_vir?source_entity_id=53066&source_entity_type=node&title=The+Miami+G20+and+the+Geopolitics+of+Eurasia%3A+Kazakhstan%E2%80%99s+Central+Role&url=https%3A%2F%2Fwww.hudson.org%2Fevents%2Fmiami-g20-geopolitics-eurasia-kazakhstans-central-role) (Hudson Institute, `Org RSVP`, Conservative / Center-Right)
-
-- **Mon, Dec 21 · 12:00 PM ET** — [Antitrust Federalism and the Framers’ Vision for a Compound Republic](https://events.zoom.us/ev/AoilkkQZge-bPPSmTUe1mKrM5sNOGOt2Xds_HTlMLrtkfMThJm1u~Ao8_2vJKNN2sCtI6mFW1Q4cGtnmwA30kpH3eD6IytgJBHiZfbUmzLMoSvvYwcn7dFPwCz1IDxrblFtv-AN9qyGnEqw) (Federalist Society, `Org RSVP`, Conservative / Center-Right)
 
 - **Mon, Dec 21 · 6:00 PM ET** — [MIRI Technical Governance Team Holiday Happy Hour](https://lu.ma/4hysi76c) (John Bennett, `Luma`, DC Tech & Defense Policy)
 
@@ -46,4 +41,4 @@
 
 
 ---
-_Source scan health: 24/38 direct web sources OK._
+_Source scan health: 25/38 direct web sources OK._
