@@ -1,26 +1,29 @@
-# DC Events Digest — Monday, December 21, 2026
+# DC Events Digest — Tuesday, December 22, 2026
 
-**3 new events today** | **0 direct social invites** | **41 total upcoming**
-
-
-
-
-## New Dinners, Receptions and Happy Hours (1)
-
-
-- **[Principles and goals for Social Security: A conference in honor of Henry Aaron](https://brookings.edu/events/principles-and-goals-for-social-security-a-conference-in-honor-of-henry-aaron)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Thu, Jan 28 | **Host:** Brookings Institution | **Where:** Washington, DC
+**4 new events today** | **0 direct social invites** | **43 total upcoming**
 
 
 
-## New Think Tank Panels and Policy Briefings (2)
+
+## New Networking Mixers and Roundtables (1)
 
 
-- **[Terms of Connection: A New Large Load Energy Strategy](https://csis.org/events/terms-connection-new-large-load-energy-strategy)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Tue, Jan 05 | **Host:** CSIS | **Where:** Washington, DC
+- **[Herodotus: Regime Change in an Age of International Warfare](https://hudson.org/events/herodotus-regime-change-age-international-warfare)** (`Org RSVP` · Conservative / Center-Right)
+  - **When:** Fri, Jan 08 · 5:00 PM ET | **Host:** Hudson Institute | **Where:** Hudson Institute, 1201 Pennsylvania Avenue, NW, Fourth Floor, Washington, DC, 20004
 
-- **[The Interrogation of Saddam Hussein](https://newamerica.org/events/the-interrogation-of-saddam-hussein)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Thu, Feb 04 | **Host:** New America | **Where:** Washington, DC
+
+
+## New Think Tank Panels and Policy Briefings (3)
+
+
+- **[The forces affecting the United States’ fiscal future](https://brookings.edu/events/the-forces-affecting-the-united-states-fiscal-future)** (`Org RSVP` · Moderate / Bipartisan)
+  - **When:** Fri, Jan 15 | **Host:** Brookings Institution | **Where:** Washington, DC
+
+- **[In Honor of Service: A Tribute to Attorney General Steve Marshall](https://fedsoc.org/events/in-honor-of-service-a-tribute-to-attorney-general-steve-marshall/registercheckguest)** (`Org RSVP` · Conservative / Center-Right)
+  - **When:** Mon, Jan 11 · 11:30 AM ET | **Host:** Federalist Society | **Where:** Washington, DC
+
+- **[2027 U.S.-Japan Security Seminar](https://csis.org/events/2027-us-japan-security-seminar)** (`Org RSVP` · Moderate / Bipartisan)
+  - **When:** Fri, Jan 22 | **Host:** CSIS | **Where:** Washington, DC
 
 
 
@@ -29,10 +32,6 @@
 
 ## Coming Up in the Next 7 Days
 
-
-- **Mon, Dec 21 · 6:00 PM ET** — [MIRI Technical Governance Team Holiday Happy Hour](https://lu.ma/4hysi76c) (John Bennett, `Luma`, DC Tech & Defense Policy)
-
-- **Tue, Dec 22** — [Why AI Could Be Development's Best Tool](https://csis.org/events/why-ai-could-be-developments-best-tool) (CSIS, `Org RSVP`, Moderate / Bipartisan)
 
 - **Thu, Dec 24** — [PlanNet Marketing Maryland Weekly Briefing](https://eventbrite.com/e/plannet-marketing-maryland-weekly-briefing-tickets-1983981896259) (Eventbrite DC Business & Networking, `Eventbrite`, Corporate / Media)
 
