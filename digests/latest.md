@@ -1,29 +1,21 @@
-# DC Events Digest — Tuesday, December 22, 2026
+# DC Events Digest — Wednesday, December 23, 2026
 
-**4 new events today** | **0 direct social invites** | **43 total upcoming**
+**3 new events today** | **0 direct social invites** | **46 total upcoming**
 
-
-
-
-## New Networking Mixers and Roundtables (1)
-
-
-- **[Herodotus: Regime Change in an Age of International Warfare](https://hudson.org/events/herodotus-regime-change-age-international-warfare)** (`Org RSVP` · Conservative / Center-Right)
-  - **When:** Fri, Jan 08 · 5:00 PM ET | **Host:** Hudson Institute | **Where:** Hudson Institute, 1201 Pennsylvania Avenue, NW, Fourth Floor, Washington, DC, 20004
 
 
 
 ## New Think Tank Panels and Policy Briefings (3)
 
 
-- **[The forces affecting the United States’ fiscal future](https://brookings.edu/events/the-forces-affecting-the-united-states-fiscal-future)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Fri, Jan 15 | **Host:** Brookings Institution | **Where:** Washington, DC
+- **[Save the Date: Inaugural CSIS Geopolitics Forecast](https://csis.org/events/save-date-inaugural-csis-geopolitics-forecast)** (`Org RSVP` · Moderate / Bipartisan)
+  - **When:** Thu, Jan 07 | **Host:** CSIS | **Where:** Washington, DC
 
-- **[In Honor of Service: A Tribute to Attorney General Steve Marshall](https://fedsoc.org/events/in-honor-of-service-a-tribute-to-attorney-general-steve-marshall/registercheckguest)** (`Org RSVP` · Conservative / Center-Right)
-  - **When:** Mon, Jan 11 · 11:30 AM ET | **Host:** Federalist Society | **Where:** Washington, DC
+- **[Nationwide Events](https://americasfuture.org/events/af-dc-free-speech-generation-book-launch-and-fireside-chat)** (`Org RSVP` · Conservative / Center-Right)
+  - **When:** Tue, Jan 19 | **Host:** America's Future | **Where:** Washington, DC
 
-- **[2027 U.S.-Japan Security Seminar](https://csis.org/events/2027-us-japan-security-seminar)** (`Org RSVP` · Moderate / Bipartisan)
-  - **When:** Fri, Jan 22 | **Host:** CSIS | **Where:** Washington, DC
+- **[What’s next for Venezuela a year after Maduro’s removal?](https://atlanticcouncil.org/event/whats-next-for-venezuela-a-year-after-maduros-removal)** (`Org RSVP` · Moderate / Bipartisan)
+  - **When:** Mon, Jan 11 | **Host:** Atlantic Council | **Where:** Washington, DC
 
 
 
@@ -40,4 +32,4 @@
 
 
 ---
-_Source scan health: 25/38 direct web sources OK._
+_Source scan health: 24/38 direct web sources OK._
