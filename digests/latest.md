@@ -1,6 +1,6 @@
-# DC Events Digest — Thursday, December 24, 2026
+# DC Events Digest — Friday, December 25, 2026
 
-**0 new events today** | **0 direct social invites** | **45 total upcoming**
+**0 new events today** | **0 direct social invites** | **44 total upcoming**
 
 
 
@@ -12,8 +12,6 @@ _No brand-new D.C. events discovered since the last run._
 
 ## Coming Up in the Next 7 Days
 
-
-- **Fri, Dec 25** — [BOLLYWOOD CHRISTMAS NIGHT: DC AFTER DARK @ Zebbie's Garden | Dec 25](https://eventbrite.com/e/bollywood-christmas-night-dc-after-dark-zebbies-garden-dec-25-tickets-2005736510897) (Eventbrite DC Conservative & Policy, `Eventbrite`, Conservative / Center-Right)
 
 - **Thu, Dec 31** — [THE RESOLUTION NYE GALA AT HYATT REGENCY HOTEL](https://eventbrite.com/e/the-resolution-nye-gala-at-hyatt-regency-hotel-tickets-1982798745423) (Eventbrite DC Conservative & Policy, `Eventbrite`, Conservative / Center-Right)
 
