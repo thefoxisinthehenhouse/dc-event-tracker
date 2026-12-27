@@ -1,14 +1,18 @@
-# DC Events Digest — Saturday, December 26, 2026
+# DC Events Digest — Sunday, December 27, 2026
 
-**1 new events today** | **1 direct social invites** | **45 total upcoming**
+**2 new events today** | **2 direct social invites** | **47 total upcoming**
 
 
 ## Featured Direct Invites (Partiful / Luma / Splash / Eventbrite)
 
 
-- **[CSPEN 9th Higher Education Policy Meeting](https://eventbrite.com/e/cspen-9th-higher-education-policy-meeting-tickets-2004250020765)** (`Eventbrite` · Moderate / Bipartisan · Panel / Policy Briefing)
-  - **When:** Tue, Feb 09 | **Host:** Eventbrite DC Government & Politics | **Where:** Intercontinental Washington DC - The Wharf, 801 Wharf Street SW, Washington, DC, 20024
-  - Bringing together the best minds on the Hill to discuss the pressing issues of Higher Education
+- **[There Is No Map: Leading When the Plan Breaks](https://lu.ma/1la40ipv)** (`Luma` · DC Tech & Defense Policy · Event)
+  - **When:** Wed, Feb 10 · 10:00 AM ET | **Host:** STATION DC | **Where:** STATION DC, Washington, DC
+  - [Approval/Waitlist]
+
+- **[Distinguished Speaker Series: Unit Economics of AI | Daniel McCarthy](https://lu.ma/ai-c17b)** (`Luma` · DC Tech & Defense Policy · Event)
+  - **When:** Tue, Jan 26 · 5:30 PM ET | **Host:** William Zhu | **Where:** Washington, DC
+  - [Approval/Waitlist]
 
 
 
