@@ -1,12 +1,30 @@
-# DC Events Digest — Thursday, December 31, 2026
+# DC Events Digest — Friday, January 01, 2027
 
-**0 new events today** | **0 direct social invites** | **54 total upcoming**
-
-
+**3 new events today** | **2 direct social invites** | **57 total upcoming**
 
 
+## Featured Direct Invites (Partiful / Luma / Splash / Eventbrite)
 
-_No brand-new D.C. events discovered since the last run._
+
+- **[Localhost Lounge DC: Life, Liberty, and Local AI with Open WebUI](https://lu.ma/bkq22nxq)** (`Luma` · DC Tech & Defense Policy · Event)
+  - **When:** Tue, Feb 02 · 5:00 PM ET | **Host:** Sarah Pratt | **Where:** Arlington, VA
+  - [Approval/Waitlist]
+
+- **[Washington DC Big Tech, Entrepreneur and Bizz Professional Networking Event](https://eventbrite.com/e/washington-dc-big-tech-entrepreneur-and-bizz-professional-networking-event-tickets-1987939375185)** (`Eventbrite` · Corporate / Media · Networking / Mixer)
+  - **When:** Mon, Feb 15 | **Host:** Eventbrite DC Business & Networking | **Where:** Elephant & Castle, 1201 Pennsylvania Avenue, Washington, DC, 20004
+  - Washington DC Biggest Professional Networking Affair - Artists , Entrepreneurs, Game-Changers & Professionals
+
+
+
+
+## New Think Tank Panels and Policy Briefings (1)
+
+
+- **[Sign Up for Premium](https://punchbowl.news/pricing)** (`Org RSVP` · Corporate / Media)
+  - **When:** Thu, Jan 14 | **Host:** Punchbowl News Events | **Where:** Washington, DC
+
+
+
 
 
 
@@ -45,7 +63,9 @@ _No brand-new D.C. events discovered since the last run._
 
 - **Thu, Jan 07 · 11:30 AM ET** — [Cato on Tour: Sarasota](https://register.cato.org/sarasota2027) (Cato Institute, `Org RSVP`, Conservative / Center-Right)
 
+- **Thu, Jan 07 · 4:00 PM ET** — [Transatlantic Defense Industrial Cooperation and NATO 3.0: A Conversation with US Ambassador to NATO Matthew Whitaker](https://hudson.org/webform/event_registration_in_person_vir?source_entity_id=52939&source_entity_type=node&title=Transatlantic%C2%A0Defense+Industrial+Cooperation+and+NATO+3.0%3A+A+Conversation+with+US+Ambassador+to+NATO+Matthew+Whitaker&url=https%3A%2F%2Fwww.hudson.org%2Fevents%2Ftransatlantic-defense-industrial-cooperation-nato-30-conversation-us-ambassador-nato-matthew) (Hudson Institute, `Org RSVP`, Conservative / Center-Right)
+
 
 
 ---
-_Source scan health: 27/38 direct web sources OK._
+_Source scan health: 24/38 direct web sources OK._
